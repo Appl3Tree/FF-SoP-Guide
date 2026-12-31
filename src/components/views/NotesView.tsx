@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
+import { SYNC_STATUS_LABELS } from '../../data/guideMeta';
 import {
   MAX_IMPORT_BYTES,
   MAX_NOTES_LENGTH,
@@ -7,6 +8,22 @@ import {
   serializeBackupJson,
 } from '../../lib/storage';
 import type { GuideStateV2, SyncStatus } from '../../types/guide';
+
+function humanizeBackupError(rawError: string): string {
+  if (rawError.startsWith('This backup belongs to ')) {
+    return 'This backup file is from a different guide. Choose a Stranger of Paradise backup file.';
+  }
+  if (rawError.startsWith('Backup file is empty')) {
+    return 'This backup file is empty. Choose a saved backup file and try again.';
+  }
+  if (rawError.includes('safety limit')) {
+    return 'This backup file is too large to load.';
+  }
+  if (rawError.startsWith('Unsupported backup')) {
+    return 'This backup file uses an unsupported format and could not be loaded.';
+  }
+  return 'Invalid backup file. Choose a backup file saved from this guide.';
+}
 
 interface NotesViewProps {
   ownerUid: string | null;
@@ -90,7 +107,7 @@ export function NotesView({
     a.download = `ff-sop-guide-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setStatusMsg({ kind: 'ok', text: 'Exported JSON backup cleanly.' });
+    setStatusMsg({ kind: 'ok', text: 'Backup file download started.' });
   };
 
   const handleImport = async (e: ChangeEvent<HTMLInputElement>) => {
@@ -98,22 +115,22 @@ export function NotesView({
     e.target.value = '';
     if (!file) return;
     if (file.size > MAX_IMPORT_BYTES) {
-      setStatusMsg({ kind: 'err', text: 'Backup file exceeds the 512 KiB safety limit.' });
+      setStatusMsg({ kind: 'err', text: 'This backup file is too large to load.' });
       return;
     }
     try {
       const res = parseBackupJson(await file.text(), allowedIds);
       if (!res.ok) {
-        setStatusMsg({ kind: 'err', text: res.error });
+        setStatusMsg({ kind: 'err', text: humanizeBackupError(res.error) });
         return;
       }
       onImportState(res.state);
       setStatusMsg({
         kind: 'ok',
-        text: `Imported ${Object.keys(res.state.checked).length} checked items and notes safely.`,
+        text: `Loaded ${Object.keys(res.state.checked).length} checked items and notes from your backup file.`,
       });
     } catch {
-      setStatusMsg({ kind: 'err', text: 'Could not read the selected file.' });
+      setStatusMsg({ kind: 'err', text: 'Could not read the selected file. Try choosing your backup file again.' });
     }
   };
 
@@ -134,8 +151,8 @@ export function NotesView({
           </span>
         </div>
         <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-          Log your 2-job Affinity percentages, Rift Floor 22+ Summon Blessing Relics, or remaining
-          Purple Orbs. Auto-saved locally &amp; via Cloud Sync.
+          Track your two-job loadouts, Affinity percentages, or remaining Purple Orbs. Saved
+          automatically on this device, and synced to your cloud account when signed in.
         </p>
         <textarea
           value={draftNotes}
@@ -145,8 +162,8 @@ export function NotesView({
           maxLength={MAX_NOTES_LENGTH}
           placeholder={
             spoilerSafe
-              ? 'Example:\n- Main Build: Breaker (Warden) 600% + Dark Knight 400% + Berserker 250% + Leviathan Blessing\n- Buffer Job: Void Knight 600% + Evoker 400% + Summoner 600%\n- Rift Floor 30 cleared for Deep Delver!'
-              : 'Example:\n- Main Build: Breaker (Warden) 600% + Dark Knight 400% + Berserker 250% + Leviathan Blessing\n- Buffer Job: Void Knight 600% + Cyclic Warrior 600% + Summoner 600%\n- Rift Floor 30 cleared for Deep Delver!'
+              ? 'Example:\n- Active Jobs: Swordsman (Greatsword) + Mage (Water/Fire)\n- Purple Orbs left: Refrin Wetlands, Crystal Mirage\n- Build goal: Knight 400% + Paladin 400%'
+              : 'Example:\n- Active Jobs: Swordsman (Greatsword) + Mage (Water/Fire)\n- Purple Orbs left: Refrin Wetlands, Crystal Mirage\n- Endgame goal: Dark Knight 400% + Berserker 250% + Cyclic Warrior 600%'
           }
           aria-label="Personal Chaos Log notes"
           className="sop-input mt-3 w-full rounded-xl p-3.5 font-mono text-xs leading-relaxed"
@@ -156,21 +173,21 @@ export function NotesView({
       <section className="min-w-0 space-y-4">
         <div className="sop-card rounded-2xl p-5">
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-            Cloud Sync &amp; JSON Backup
+            Cloud Sync &amp; Backup File
           </h2>
           <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-            Sync status: <strong className="font-mono uppercase">{syncStatus}</strong>
+            Sync status: <strong>{SYNC_STATUS_LABELS[syncStatus]}</strong>
           </p>
           <div className="mt-4 space-y-2.5">
             <button type="button" onClick={onOpenAuth} className="btn-primary w-full rounded-xl px-4 py-2.5 text-xs font-semibold">
-              Manage Cloud Sync Account
+              Manage Cloud Account
             </button>
             <button type="button" onClick={handleExport} className="btn-secondary w-full rounded-xl px-4 py-2.5 text-xs font-semibold">
-              Export JSON Backup
+              Save Backup File
             </button>
             <input ref={fileInputRef} type="file" accept="application/json,.json" onChange={(e) => void handleImport(e)} className="hidden" />
             <button type="button" onClick={() => fileInputRef.current?.click()} className="btn-secondary w-full rounded-xl px-4 py-2.5 text-xs font-semibold">
-              Import JSON Backup
+              Load Backup File
             </button>
           </div>
           {statusMsg && (
@@ -189,10 +206,11 @@ export function NotesView({
 
         <div className="sop-card rounded-2xl p-5">
           <h2 className="font-display text-base font-bold text-[var(--accent-chaos)]">
-            Reset Local Progress
+            Reset Progress on This Device
           </h2>
           <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-            Clears all checked milestones and notes while preserving theme &amp; edition settings.
+            Clears all checked items and Chaos Log notes (and syncs that reset if signed in) while
+            keeping your theme and edition settings.
           </p>
           {!confirmReset ? (
             <button type="button" onClick={() => setConfirmReset(true)} className="sop-btn-danger-soft mt-3 w-full rounded-xl px-4 py-2 text-xs font-semibold">

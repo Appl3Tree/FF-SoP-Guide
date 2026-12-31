@@ -1,4 +1,4 @@
-import type { ArcId, EditionMode, NavTabId } from '../types/guide';
+import type { ArcId, EditionMode, NavTabId, SyncStatus } from '../types/guide';
 
 export const GUIDE_SLUG = 'ff-sop';
 export const GUIDE_TITLE = 'Stranger of Paradise: Final Fantasy Origin';
@@ -7,6 +7,15 @@ export const GUIDE_SUBTITLE = 'Chaos Shrine 100% Codex — Base + 3 Season Pass 
 export const STORAGE_KEY = 'ffSopGuide.state.v2';
 export const THEME_STORAGE_KEY = 'ffSopGuide.theme';
 export const COMPANION_STORAGE_KEY = 'ff-guides:companion:ff-sop';
+
+export const SYNC_STATUS_LABELS: Record<SyncStatus, string> = {
+  idle: 'Not signed in',
+  syncing: 'Syncing…',
+  synced: 'Synced to cloud',
+  conflict: 'Needs review',
+  error: 'Sync paused',
+  'local-only': 'Saved on this device',
+};
 
 export const ARC_META: {
   id: ArcId;
@@ -69,5 +78,5 @@ export const NAV_TABS: {
   { id: 'endgame', label: 'Builds, Fuse & Rift', shortLabel: 'Endgame', description: '400%/600%/800% Affinities, Limit Releases (30→300), Fuse & Summon Blessings' },
   { id: 'codex', label: 'Bosses & Archives', shortLabel: 'Codex', description: 'Boss weak points, mechanics & Fool’s Missives / Lufenian Reports' },
   { id: 'achievements', label: '83 Trophies & DLCs', shortLabel: 'Trophies', description: 'Base (46) + DLC 1 (12) + DLC 2 (13) + DLC 3 (12) & platform quirks' },
-  { id: 'notes', label: 'Chaos Log', shortLabel: 'Log', description: 'Personal build notes, JSON backup & Firebase Cloud Sync' },
+  { id: 'notes', label: 'Chaos Log', shortLabel: 'Log', description: 'Personal build notes, backup file & cloud sync' },
 ];

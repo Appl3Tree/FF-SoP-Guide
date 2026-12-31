@@ -10,7 +10,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     spoilerAlias: 'Chaos Shrine Boss',
     category: 'Main Story Boss',
     mission: "Illusion at Journey's End (Mission 1 — Chaos Shrine)",
-    weaknesses: 'Holy (Boss Almanac); Water counters Firebringer and Fire counters Ice Sword',
+    weaknesses: 'Holy; Water douses Firebringer and Fire melts Ice Sword',
     keyAttacks: 'Blaze, Firebringer, Inferno, Ice Sword, Stinger II, Blizzaga, and unblockable Fiery Hold.',
     tactics:
       'Soul Shield Blaze and save the Instant Ability for Phase 2. When Ice Sword forms, return Blaze to melt the blade and punish the opening. Dodge Fiery Hold to the side.',

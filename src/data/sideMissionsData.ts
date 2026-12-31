@@ -36,7 +36,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockMethod: 'Hidden Purple Orb #3 inside Memories of Poison (The Wicked Arbor)',
     purpleOrb: true,
     orbExactGuide:
-      'In Memories of Poison (The Wicked Arbor), advance into Cave of Dying Light (before the 3rd Cube) to the room with a hole in the floor and a poison flower high on a ledge. Either snipe the flower with a ranged spell/ability (Mage/Lancer/Guns) OR drop into the hole and loop upward past the guarding Tonberry to slash it. Destroying the flower withers the ground-level vine wall near the hole—break the roots to touch the Purple Orb.',
+      'In Memories of Poison (The Wicked Arbor), advance into Cave of Dying Light (before the 3rd Cube) to the room with a hole in the floor and a poison flower high on a ledge. Either snipe the flower with a ranged spell or Lance Hurl (Mage or Lancer) OR drop into the hole and loop upward past the guarding Tonberry to slash it. Destroying the flower withers the ground-level vine wall near the hole—break the roots to touch the Purple Orb.',
     rewards: 'Anima Shards, marshland equipment drops, counts toward Strangers’ Memories (3/24)',
     tip: 'Hunt five Flans. From the Tonberry cave, climb the rope for the first and take the uphill branch to the second. Descend to the Cube; check right for the third and take the opposite path past the Malboro to the fourth by the weather orb. Toggle the orb, clear the water enemies and drop past the chest to the fifth Flan.',
   },
@@ -125,7 +125,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Indigo Memories: The Damned',
     location: 'Refrin Wetlands',
     unlockMethod: 'Automatic story unlock after Natural Distortion (Mission 4)',
-    rewards: 'Smith’s Hammer I (Smithy upgrade)',
+    rewards: 'Smith’s Hammer I (unlocks 5-star gear upgrades at the Smithy)',
     tip: 'Hunt three Master Tonberries. From the boss-side Cube, climb the rope and cross both stone bridges for the first. Climb its rope and make it rain to reach the next Cube. Clear the weather there and take the lower cave for the second. Return to the Cube, drop by the weather orb, switch back to rain and follow the branch crossing through Pass of the Branded to the third by the water. Clear nearby mobs before engaging each Tonberry.',
   },
   {
@@ -143,7 +143,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Indigo Memories: The Trapped',
     location: 'Mount Gulg',
     unlockMethod: 'Automatic story unlock after Memories of Fire (Mission 8)',
-    rewards: 'Smith’s Hammer II (Smithy upgrade)',
+    rewards: 'Smith’s Hammer II (unlocks swapping gear stat effects at the Smithy)',
     tip: 'Hunt three Master Tonberries. At the first bend by the blue braziers, climb into the bat cave for the one on the stairs. Return to the main path, cross the stone arch and pass the Ogre to the second Cube. Check the ledge by the former breakable-wall passage across the bridge, then drop from the first bridge to the lower route past the Wraiths and Ogre for the last. Fight at range or catch their spells with Runic.',
   },
   {

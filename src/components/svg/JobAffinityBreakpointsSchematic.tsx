@@ -2,7 +2,7 @@ export function JobAffinityBreakpointsSchematic() {
   const tiers = [
     { label: '20–160%', sub: 'Wisdom I–IV', detail: 'Flat Stats & Passives', x: 18, w: 174, col: 'var(--ink-secondary)' },
     { label: '250%', sub: 'Unique Trait', detail: 'Berserker Protect/Shell', x: 204, w: 174, col: 'var(--accent-emerald)' },
-    { label: '400%', sub: 'Signature Bonus', detail: 'Knight Invincible / DK ND', x: 390, w: 178, col: 'var(--accent-chaos)' },
+    { label: '400%', sub: 'Signature Bonus', detail: 'Knight Invincible / Near Death', x: 390, w: 178, col: 'var(--accent-chaos)' },
     { label: '600% (DLC 2)', sub: 'Rift Floor 13+', detail: '2× Wisdom + Cyclic Loop', x: 580, w: 178, col: 'var(--accent-lufenia)' },
     { label: '800% (DLC 3)', sub: 'Different Future', detail: 'Essence Stat Scaling', x: 770, w: 172, col: 'var(--accent-amber)' },
   ];
@@ -12,7 +12,7 @@ export function JobAffinityBreakpointsSchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-chaos)]">
-            Verified 35-Job Tree &amp; 10-Tier Job Affinity Scale
+            35-Job Tree &amp; 10-Tier Job Affinity Scale
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             10 Basic · 12 Advanced · 13 Expert Jobs · 20% → 400% (Base) → 600% (DLC 2) → 800% (DLC 3)

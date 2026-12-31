@@ -11,7 +11,7 @@ export function ChaosCampaignRoadmapSchematic({
   spoilerSafe,
   onSelectStop,
 }: ChaosCampaignRoadmapSchematicProps) {
-  const dlc1Boss = spoilerSafe ? 'DLC 1 Final Boss · Staff' : 'Bahamut & WoL · Staff';
+  const dlc1Boss = spoilerSafe ? 'DLC 1 Final Boss · Staff' : 'Bahamut & Warrior of Light · Staff';
   const dlc3Boss = spoilerSafe ? '800% Affinity · Epilogue' : 'Emperor & True Epilogue';
 
   const nodes: {
@@ -28,7 +28,7 @@ export function ChaosCampaignRoadmapSchematic({
     { id: 's1', stopId: 'wt-01-chaos-shrine', title: 'Act I · Missions 1–6', sub: 'Chaos Shrine → Flying Fortress', badge: '2 Purple Orbs (M4 & M5)', x: 18, y: 48, w: 222, accent: 'var(--accent-chaos)' },
     { id: 's2', stopId: 'wt-07-wicked-arbor', title: 'Act II · Fire & Earth', sub: 'Missions 7–10 (Either Order)', badge: '3 Purple Orbs (M7/M8/M10)', x: 256, y: 48, w: 222, accent: 'var(--accent-amber)' },
     { id: 's3', stopId: 'wt-11-ruins-of-machina', title: 'Act III · Water & Tower', sub: 'Missions 11–13 · Kraken', badge: '1 Purple Orb (M11 Ruins)', x: 494, y: 48, w: 222, accent: 'var(--accent-lufenia)' },
-    { id: 's4', stopId: 'wt-14-vigilia-court', title: 'Act IV · Paradise & CHAOS', sub: 'Missions 14–16 · Lv. 200', badge: 'Orb #7 (M15) + Lv. 99 Cap', x: 732, y: 48, w: 210, accent: 'var(--accent-emerald)' },
+    { id: 's4', stopId: 'wt-14-vigilia-court', title: 'Act IV · Paradise & Finale', sub: 'Missions 14–16 · CHAOS Lv. 200', badge: 'Orb #7 (M15) + Lv. 99 Cap', x: 732, y: 48, w: 210, accent: 'var(--accent-emerald)' },
     {
       id: 's5',
       stopId: editionMode === 'base-only' ? 'wt-16-warriors-of-calamity' : 'wt-17-dlc1-bahamut',
@@ -69,7 +69,7 @@ export function ChaosCampaignRoadmapSchematic({
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-chaos)]">
-            Verified Base → 3 Season Pass DLCs &amp; Extra Mode Roadmap
+            Base Campaign → 3 Season Pass DLCs &amp; Extra Mode Roadmap
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             16 Main Missions (0 Missables!) → 7 Purple Orbs → BAHAMUT → Rift F22+ Cutoff → LUFENIA

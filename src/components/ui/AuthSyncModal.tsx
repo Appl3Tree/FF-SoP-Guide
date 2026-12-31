@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import type { User } from 'firebase/auth';
+import { SYNC_STATUS_LABELS } from '../../data/guideMeta';
 import {
   isFirebaseConfigured,
   mapAuthError,
@@ -10,6 +11,17 @@ import {
   signOutUser,
 } from '../../lib/firebase';
 import type { SyncStatus } from '../../types/guide';
+
+function humanizeAuthError(err: unknown): string {
+  const msg = mapAuthError(err);
+  if (msg.startsWith('Authentication could not be completed')) {
+    return 'Could not sign in right now. Your progress is still saved on this device.';
+  }
+  if (msg.startsWith('Network error')) {
+    return 'Network error — your progress is still saved on this device.';
+  }
+  return msg;
+}
 
 interface AuthSyncModalProps {
   open: boolean;
@@ -83,7 +95,7 @@ export function AuthSyncModal({
       await signInWithGoogle();
       if (openSeqRef.current === seq) onClose();
     } catch (err) {
-      if (openSeqRef.current === seq) setErrorMsg(mapAuthError(err));
+      if (openSeqRef.current === seq) setErrorMsg(humanizeAuthError(err));
     } finally {
       if (openSeqRef.current === seq) setBusy(false);
     }
@@ -116,7 +128,7 @@ export function AuthSyncModal({
         if (openSeqRef.current === seq) onClose();
       }
     } catch (err) {
-      if (openSeqRef.current === seq) setErrorMsg(mapAuthError(err));
+      if (openSeqRef.current === seq) setErrorMsg(humanizeAuthError(err));
     } finally {
       if (openSeqRef.current === seq) setBusy(false);
     }
@@ -132,7 +144,7 @@ export function AuthSyncModal({
       await signOutUser();
       if (openSeqRef.current === seq) onClose();
     } catch (err) {
-      if (openSeqRef.current === seq) setErrorMsg(mapAuthError(err));
+      if (openSeqRef.current === seq) setErrorMsg(humanizeAuthError(err));
     } finally {
       if (openSeqRef.current === seq) setBusy(false);
     }
@@ -152,7 +164,7 @@ export function AuthSyncModal({
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-chaos)]">
-              FF-Guides Suite Cloud Sync
+              Cloud Account Sync
             </p>
             <h2 id="auth-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
               {user ? 'Cloud Sync Active' : 'Sign In to Sync Progress'}
@@ -171,11 +183,11 @@ export function AuthSyncModal({
 
         {!isFirebaseConfigured ? (
           <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs text-[var(--ink-secondary)]">
-            <p className="font-semibold text-[var(--ink-primary)]">Local-Only Offline Mode</p>
+            <p className="font-semibold text-[var(--ink-primary)]">Saved on This Device</p>
             <p className="mt-1">
-              Firebase credentials are not configured in this build. All checklist progress,
-              Edition Lens settings, and Chaos Log notes are saved safely in your browser and can
-              be backed up via JSON Export/Import.
+              Cloud sync is not turned on here. All checklist progress, Edition Lens settings, and
+              Chaos Log notes are saved safely on this device and can be saved or restored with a
+              backup file.
             </p>
           </div>
         ) : user ? (
@@ -183,18 +195,18 @@ export function AuthSyncModal({
             <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs">
               <p className="text-[var(--ink-muted)]">Signed in as</p>
               <p className="mt-0.5 font-mono text-sm font-semibold text-[var(--ink-primary)]">
-                {user.email ?? user.displayName ?? 'Authenticated Account'}
+                {user.email ?? user.displayName ?? 'Signed-in account'}
               </p>
               <p className="mt-2 text-[var(--ink-secondary)]">
-                Sync Status: <strong className="uppercase">{syncStatus}</strong>
+                Sync status: <strong>{SYNC_STATUS_LABELS[syncStatus]}</strong>
               </p>
               <p className="mt-1 text-[11px] text-[var(--ink-muted)]">
-                Path: <code>/users/&#123;uid&#125;/guides/ff-sop</code>
+                Your checklist progress and Chaos Log notes sync automatically with your cloud account.
               </p>
             </div>
-            {syncError && (
+            {(errorMsg || syncError) && (
               <p role="alert" className="sop-callout-chaos rounded-lg px-3 py-2 text-xs text-[var(--accent-chaos)]">
-                {syncError}
+                {errorMsg ?? syncError}
               </p>
             )}
             <button

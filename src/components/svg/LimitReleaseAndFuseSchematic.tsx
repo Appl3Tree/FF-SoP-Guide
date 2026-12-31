@@ -13,10 +13,10 @@ export function LimitReleaseAndFuseSchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-lufenia)]">
-            Verified Limit Releases (30 → 300) &amp; Smithy Fuse / Replication Rule
+            Limit Releases (30 → 300) &amp; Smithy Fuse / Replication Rule
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
-            Job Level Cap Ladder &amp; Critical Relic Summon Blessing Base-Item Invariant
+            Job Level Cap Ladder &amp; Relic Summon Blessing Base-Item Rule
           </h3>
         </div>
         <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-2.5 py-0.5 font-mono text-[11px] text-[var(--ink-secondary)]">

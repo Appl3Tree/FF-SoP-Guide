@@ -84,7 +84,7 @@ export function useGuideProgress() {
       } catch {
         if (authSeqRef.current !== pushSeq) return;
         setSyncStatus('error');
-        setSyncError('Cloud sync paused — progress remains saved locally.');
+        setSyncError('Cloud sync paused — your progress is still saved on this device.');
       }
     }, 650);
   }, []);
@@ -150,7 +150,7 @@ export function useGuideProgress() {
         if (!cancelled && authSeqRef.current === mySeq) {
           syncBlockedRef.current = true;
           setSyncStatus('error');
-          setSyncError('Could not reach cloud save — running safely in local-only mode.');
+          setSyncError('Could not reach your cloud save — your progress is still saved on this device.');
         }
         return;
       }
@@ -167,7 +167,7 @@ export function useGuideProgress() {
           } catch {
             if (!cancelled && authSeqRef.current === mySeq) {
               setSyncStatus('error');
-              setSyncError('Saved locally; initial cloud push will retry on next edit.');
+              setSyncError('Saved on this device; cloud sync will try again on your next change.');
             }
             return;
           }
@@ -238,7 +238,7 @@ export function useGuideProgress() {
         } catch {
           if (authSeqRef.current !== resolveSeq || userRef.current?.uid !== activeUser.uid) return;
           setSyncStatus('error');
-          setSyncError('Resolved locally; cloud push will retry on next edit.');
+          setSyncError('Saved on this device; cloud sync will try again on your next change.');
         }
       }
     },

@@ -40,7 +40,6 @@ export function SyncConflictModal({
     conflict.localState.preferences.guideMode !== conflict.cloudState.preferences.guideMode;
   const spoilerDiffers =
     conflict.localState.preferences.spoilerSafe !== conflict.cloudState.preferences.spoilerSafe;
-  const formatTime = (ts: number) => (ts > 0 ? new Date(ts).toLocaleString() : 'Not timestamped');
 
   return (
     <div
@@ -55,18 +54,23 @@ export function SyncConflictModal({
           Sync Conflict Detected
         </p>
         <h2 id="conflict-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Reconcile Your Stranger of Paradise Progress
+          Choose Which Progress to Keep
         </h2>
         <p id="conflict-modal-desc" className="mt-1 text-sm text-[var(--ink-secondary)]">
           This device and your cloud save have different checked missions, jobs, trophies, or
-          notes. Merging preserves every checked milestone from both saves.
+          notes. Merging keeps every checked item from both saves.
         </p>
 
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4">
-            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">This Device (Local)</h3>
+            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">Saved on This Device</h3>
             <p className="mt-1 font-mono text-xs text-[var(--accent-chaos)]">{localCount} items checked</p>
-            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {formatTime(conflict.localState.updatedAt)}</p>
+            <p className="text-[11px] text-[var(--ink-muted)]">
+              Updated:{' '}
+              {conflict.localState.updatedAt > 0
+                ? new Date(conflict.localState.updatedAt).toLocaleString()
+                : 'No saved time'}
+            </p>
             {conflict.onlyLocalIds.length > 0 && (
               <ul className="mt-2 space-y-1 text-xs text-[var(--ink-secondary)]">
                 {conflict.onlyLocalIds.slice(0, 5).map((id) => (
@@ -84,7 +88,12 @@ export function SyncConflictModal({
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4">
             <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">Cloud Save</h3>
             <p className="mt-1 font-mono text-xs text-[var(--accent-emerald)]">{cloudCount} items checked</p>
-            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {formatTime(conflict.cloudState.updatedAt)}</p>
+            <p className="text-[11px] text-[var(--ink-muted)]">
+              Updated:{' '}
+              {conflict.cloudState.updatedAt > 0
+                ? new Date(conflict.cloudState.updatedAt).toLocaleString()
+                : 'No saved time'}
+            </p>
             {conflict.onlyCloudIds.length > 0 && (
               <ul className="mt-2 space-y-1 text-xs text-[var(--ink-secondary)]">
                 {conflict.onlyCloudIds.slice(0, 5).map((id) => (
@@ -121,7 +130,7 @@ export function SyncConflictModal({
             Keep Cloud
           </button>
           <button type="button" onClick={() => onResolve('local')} className="btn-secondary rounded-xl px-4 py-2 text-sm font-semibold">
-            Keep Local
+            Keep This Device
           </button>
           <button ref={mergeBtnRef} type="button" onClick={() => onResolve('merge')} className="btn-primary rounded-xl px-4 py-2 text-sm font-semibold">
             Merge Both (Recommended)

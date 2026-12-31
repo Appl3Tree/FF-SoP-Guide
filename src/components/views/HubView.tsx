@@ -57,12 +57,24 @@ export function HubView({
               Stranger of Paradise: Final Fantasy Origin
             </h1>
             <p className="text-sm leading-relaxed text-[var(--ink-secondary)] md:text-base">
-              Complete 100% companion across all <strong>16 Main Missions</strong> (FF1–FF15
-              homages), <strong>24 Base Side Missions</strong> (including all{' '}
-              <strong>7 Hidden Purple Orbs</strong>), <strong>35 Jobs</strong> &amp;{' '}
-              <strong>10 Weapons</strong>, <strong>400%–800% Affinity Builds</strong>,{' '}
-              <strong>Rift Labyrinth</strong>, <strong>Smithy Fuse &amp; Replication</strong>, and{' '}
-              <strong>Extra Mode trophy rules</strong>.
+              {editionMode === 'base-only' ? (
+                <>
+                  Complete 100% guide across all <strong>16 Main Missions</strong> (FF1–FF15
+                  homages), <strong>24 Base Side Missions</strong> (including all{' '}
+                  <strong>7 Hidden Purple Orbs</strong>), <strong>28 Jobs</strong> &amp;{' '}
+                  <strong>8 Weapons</strong>, <strong>400% Job Affinity Builds</strong>,{' '}
+                  <strong>CHAOS Difficulty</strong>, and <strong>Extra Mode trophy rules</strong>.
+                </>
+              ) : (
+                <>
+                  Complete 100% guide across all <strong>16 Main Missions</strong> (FF1–FF15
+                  homages), <strong>24 Base Side Missions</strong> (including all{' '}
+                  <strong>7 Hidden Purple Orbs</strong>), <strong>35 Jobs</strong> &amp;{' '}
+                  <strong>10 Weapons</strong>, <strong>400%–800% Affinity Builds</strong>,{' '}
+                  <strong>Rift Labyrinth</strong>, <strong>Smithy Fuse &amp; Replication</strong>,
+                  and <strong>Extra Mode trophy rules</strong>.
+                </>
+              )}
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <button
@@ -88,7 +100,9 @@ export function HubView({
                 onClick={() => onNavigate('endgame')}
                 className="btn-secondary rounded-xl px-4 py-2.5 text-xs font-semibold sm:text-sm"
               >
-                400% Builds &amp; Rift Fuse
+                {editionMode === 'base-only'
+                  ? '400% Builds & CHAOS Cap'
+                  : '400% Builds & Rift Fuse'}
               </button>
             </div>
           </div>
@@ -195,7 +209,11 @@ export function HubView({
                       : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)]'
                   }`}
                 >
-                  {gm === 'completionist' ? '100% + Rift F30+' : 'Story + Extra Mode'}
+                  {gm === 'completionist'
+                    ? editionMode === 'base-only'
+                      ? '100% Base Platinum'
+                      : '100% + Rift F30+'
+                    : 'Story + Extra Mode'}
                 </button>
               ))}
             </div>

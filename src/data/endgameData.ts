@@ -33,7 +33,7 @@ export const AFFINITY_BREAKPOINTS: AffinityBreakpointEntry[] = [
     jobAndTier: 'Berserker 250%',
     bonusName: 'Savage Awakening',
     pack: 'Base',
-    effect: 'Grants automatic Protect and Shell while Near Death (does not stack with White Magic Protect/Shell after v1.21).',
+    effect: 'Grants automatic Protect and Shell while Near Death (does not stack with White Magic Protect/Shell on updated versions).',
     synergy: 'Pair with Dark Knight 400% for permanent, undispellable Protect and Shell without spending MP.',
   },
   {
@@ -51,7 +51,7 @@ export const AFFINITY_BREAKPOINTS: AffinityBreakpointEntry[] = [
     bonusName: 'Power of Void / Memories of a Void Knight',
     pack: 'Base',
     effect:
-      '400%: Command Ability MP Cost -34% (effective -25% standalone post-v1.11, including Bringers). 600% (DLC 2): Permanent Haste whenever Max MP >= 400.',
+      '400%: Command Ability MP Cost -34% (cuts MP cost by ~25% on its own under the updated cost formula, including Bringers). 600% (DLC 2): Permanent Haste whenever Max MP >= 400.',
     synergy: 'Essential for Infinite Lightbringer loops and cutting Dimension Bringer / Chaosbringer activation cost.',
   },
   {
@@ -78,7 +78,7 @@ export const AFFINITY_BREAKPOINTS: AffinityBreakpointEntry[] = [
     pack: 'DLC 2',
     effect: 'Triggering any Combo Ability Effect also triggers all "On Successful Parry" effects.',
     synergy:
-      'Pair with Samurai 400% (guaranteed crit on parry) and Parry: MP Recovery Master Points for effortless infinite MP during combos.',
+      'Pair with Samurai 400% (guaranteed critical hit on parry) and Parry: MP Recovery Master Points for effortless infinite MP during combos.',
     editionOnly: 'complete-dlc',
   },
   {
@@ -95,8 +95,8 @@ export const AFFINITY_BREAKPOINTS: AffinityBreakpointEntry[] = [
     bonusName: 'Memories of a Liberator',
     pack: 'DLC 2',
     effect:
-      'Shares ~12% of the wearer’s base stats (STR, AGI, STA, INT, SPI, LCK) with all party members (stacks across multiple allies; 400% shares Potions & revives allies).',
-    synergy: 'Best-in-slot affinity for BOTH AI party companions—stack high Summon Blessing stats + Liberator 600% on allies to supercharge Jack.',
+      'Shares ~12% of the wearer’s base stats (Strength, Agility, Stamina, Intellect, Spirit, Luck) with all party members (stacks across multiple allies; 400% shares Potions & revives allies).',
+    synergy: 'Strongest support affinity for BOTH AI party companions—stack high Summon Blessing stats + Liberator 600% on allies to supercharge Jack.',
     editionOnly: 'complete-dlc',
   },
   {
@@ -125,7 +125,7 @@ export const AFFINITY_BREAKPOINTS: AffinityBreakpointEntry[] = [
     bonusName: 'Shadowbreaker / Memories of a Breaker',
     pack: 'Base',
     effect:
-      '400%: Soul Bursting enemies increases damage dealt (stacks up to 5x for 20s). 600% (DLC 2): Successful Soul Shield stacks Strength up to 20x (~+30 STR).',
+      '400%: Soul Bursting enemies increases damage dealt (stacks up to 5x for 20 seconds). 600% (DLC 2): Successful Soul Shield stacks Strength up to 20x (~+30 Strength).',
     synergy: 'Cornerstone of one-shot Zantetsuken / Shin-Zantetsuken boss-deletion builds across Rift Floors 22–100+.',
   },
   {
@@ -189,7 +189,7 @@ export const FUSE_AND_BLESSING_RULES: FuseAndBlessingRule[] = [
     pack: 'DLC 1',
     title: 'Evocation (Blue) vs. Ultima (Purple) Class Trees',
     detail:
-      'Unlocked after clearing Trials of the Dragon King on any Lv. 30 job using Rat Tails (~60 Rat Tails to max one branch for Beyond Power). Each job gains two subclasses that alter its signature Job Action, add +6 Master Points, +18% Status Ailment Resistance, and +40% Elemental Vulnerability Resistance, and sum gear subclass affinity toward Ranked Chaos Effects.',
+      'Unlocked via Conversations with Bahamut after earning your first Rat Tail on BAHAMUT difficulty (~60 Rat Tails maxes one branch on any Lv. 30 job for Beyond Power). Each job gains two subclasses that alter its signature Job Action, add +6 Master Points, +18% Status Ailment Resistance, and +40% Elemental Vulnerability Resistance, and sum gear subclass affinity toward Ranked Chaos Effects.',
     editionOnly: 'complete-dlc',
   },
   {
@@ -210,9 +210,9 @@ export const FUSE_AND_BLESSING_RULES: FuseAndBlessingRule[] = [
   {
     id: 'rule-smithy-fuse',
     pack: 'DLC 2',
-    title: 'Smithy Fuse (DLC 2) & Post-v1.31 Affinity Caps',
+    title: 'Smithy Fuse (DLC 2) & Maximum Gear Affinity Caps',
     detail:
-      'Unlocked at Rift Floor 3 (Tonberry Blacksmith). Fuse destroys a same-slot Material piece to transfer Job Affinities (base/Ultima/Evocation), Weapon Abilities, and Special/Chaos Effects onto your Base piece using Job Crests, Rat Tails, and Anima Crystals (keep item levels within ~5 levels for minimal Anima cost). Max gear affinities: 1H/single armor = 250% (190+60), Shields = 77% (57+20), 2H Weapons = 350% (270+80), 2-Slot Armor = 557% (437+120).',
+      'Unlocked at Rift Floor 3 (Tonberry Blacksmith). Fuse destroys a same-slot Material piece to transfer Job Affinities (base/Ultima/Evocation), Weapon Abilities, and Special/Chaos Effects onto your Base piece using Job Crests, Rat Tails, and Anima Crystals (keep item levels within ~5 levels for low Anima Crystal costs). Max gear affinities: 1H/single armor = 250% (190%+60%), Shields = 77% (57%+20%), 2H Weapons = 350% (270%+80%), 2-Slot Armor = 557% (437%+120%).',
     editionOnly: 'complete-dlc',
   },
   {
@@ -236,7 +236,7 @@ export const FUSE_AND_BLESSING_RULES: FuseAndBlessingRule[] = [
     pack: 'DLC 3',
     title: 'Smithy Replication & Manikin Materials (DLC 3)',
     detail:
-      'Unlocked after clearing A Hopeful Future on LUFENIA difficulty. Defeating purple-plasma Manikins drops Manikin Materials, which substitute for standard Smithy mats (not Rift Identification) and power Replication to duplicate perfected gear—including its Chaos Effects—for allies or alternate builds (unlocks The Technology of Lufenia).',
+      'Unlocked after clearing A Hopeful Future on LUFENIA difficulty. Defeating purple-plasma Manikins drops Manikin Materials, which substitute for standard Smithy materials (not Rift Identification) and power Replication to duplicate perfected gear—including its Chaos Effects and Summon Blessing—for allies or alternate builds (unlocks The Technology of Lufenia).',
     editionOnly: 'complete-dlc',
   },
   {

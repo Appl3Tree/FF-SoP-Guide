@@ -98,7 +98,13 @@ export function WalkthroughView({
     return WALKTHROUGH_STOPS.filter((stop) => {
       if (stop.editionOnly && stop.editionOnly !== editionMode) return false;
       if (focusedStopId && stop.id === focusedStopId) return true;
-      if (activeArcFilter !== 'all' && stop.arcId !== activeArcFilter) return false;
+      if (
+        activeArcFilter !== 'all' &&
+        stop.arcId !== activeArcFilter &&
+        !(activeArcFilter === 'postgame' && stop.id === 'wt-16-warriors-of-calamity')
+      ) {
+        return false;
+      }
       if (guideMode === 'story' && !stop.storyModeEssential) return false;
       if (
         showOnlyOrbsAndDlc &&
@@ -133,7 +139,9 @@ export function WalkthroughView({
               onChange={(e) => onSetShowOnlyOrbsAndDlc(e.target.checked)}
               className="h-3.5 w-3.5 accent-[var(--accent-chaos)]"
             />
-            Only Purple Orbs &amp; DLC Milestones
+            {editionMode === 'complete-dlc'
+              ? 'Only Purple Orbs & DLC Milestones'
+              : 'Only Purple Orb Missions'}
           </label>
         </div>
 
@@ -230,7 +238,7 @@ export function WalkthroughView({
                 </div>
               )}
 
-              {stop.extraModeNote && (
+              {stop.editionOnly && stop.extraModeNote && (
                 <div className="sop-callout-amber mt-3 rounded-xl px-3.5 py-2 text-xs text-[var(--ink-primary)]">
                   <strong className="font-mono uppercase text-[var(--accent-amber)]">
                     Extra Mode / Difficulty Note:{' '}
@@ -253,6 +261,15 @@ export function WalkthroughView({
                   </li>
                 ))}
               </ol>
+
+              {!stop.editionOnly && stop.extraModeNote && (
+                <div className="sop-callout-amber mt-4 rounded-xl px-3.5 py-2.5 text-xs text-[var(--ink-primary)]">
+                  <strong className="font-mono uppercase text-[var(--accent-amber)]">
+                    After Clearing This Mission:{' '}
+                  </strong>
+                  <SpoilerText text={stop.extraModeNote} spoilerSafe={spoilerSafe} />
+                </div>
+              )}
 
               {stop.pickups.length > 0 && (
                 <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-3.5">

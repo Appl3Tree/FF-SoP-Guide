@@ -63,7 +63,7 @@ export const TROPHY_PACK_SUMMARY: {
   ],
   platformNotes: [
     'PS5, PS4, Xbox One/Series X|S (1,585G), and Steam all share the complete 83-trophy/achievement list (including A Tale of Origins and Endings on Xbox and Steam).',
-    'Epic Games Store ONLY contains the 46 Base Game achievements (1,000 XP) — the 37 Season Pass DLC achievements were never added to EGS.',
+    'Epic Games Store ONLY contains the 46 Base Game achievements (1,000 XP) — the 37 Season Pass DLC achievements were never added to the Epic Games Store.',
     'PlayStation has separate PS4 and PS5 83-trophy lists with 2-way cross-save and autopop (occasionally individual Expert Job trophies need a quick Job Tree toggle to pop).',
     'Xbox uses Smart Delivery (single shared 83-achievement list; not Xbox Play Anywhere).',
     'Multiplayer supports cross-gen co-op within console families (PS4 ↔ PS5, Xbox One ↔ Series X|S), with NO cross-platform play (including no Steam ↔ Epic cross-play).',
