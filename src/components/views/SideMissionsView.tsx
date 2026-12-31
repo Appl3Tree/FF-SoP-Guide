@@ -140,7 +140,8 @@ export function SideMissionsView({
               <p className="text-[var(--ink-primary)]">
                 <strong>Rewards:</strong> {m.rewards}
               </p>
-              <p className="text-[11px] text-[var(--ink-secondary)]">
+              <p className="text-[11px] leading-relaxed text-[var(--ink-secondary)]">
+                <strong className="text-[var(--ink-primary)]">Mission route:</strong>{' '}
                 <SpoilerText text={m.tip} spoilerSafe={spoilerSafe} />
               </p>
             </div>

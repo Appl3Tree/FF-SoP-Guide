@@ -10,12 +10,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     location: 'Chaos Shrine',
     ffHomage: 'FF1 — Chaos Shrine',
     summary:
-      'Complete the introductory prologue A Desperate Struggle, then clear the Chaos Shrine dungeon to unlock the World Map, Swordfighter, and the first Cornelian side mission.',
+      'Finish A Desperate Struggle, then take the Chaos Shrine route through the Temple of the Dead, the Shrine of Bygone Light, and the Tower of Fate.',
     steps: [
-      'Finish the brief A Desperate Struggle combat tutorial to master Soul Shield (recovers MP and raises Max MP) and Soul Burst (refills MP and triggers shatter finishes).',
-      'Advance through the Chaos Shrine halls, smashing broken pillars and testing Swordsman, Duelist, and Pugilist before picking up your first Sword to unlock Swordfighter.',
-      'Open the shortcut doors back to the Cubes and clear the Dark Vent guarding the upper chapel.',
-      'Defeat the Chaos Shrine guardian at the altar to claim the first trophy (Hopes and Dreams) and unlock Pravoka Seagrot plus Azure Memories: The Believer.',
+      'A Desperate Struggle — Fight the opening dragon, complete the five combat lessons, then use the blue portal to leave training. Exit Cornelia Castle and select Illusion at Journey’s End on the World Map.',
+      'Temple of the Dead — Use the first Cube, clear the Goblins and take the stairs at the first fork for a chest. Drop from the upper ledge, defeat the Goblin Guard, then break and Soul Burst the Dark Vent to uncover the stairs to the second Cube. Take the stairs down beside it for a chest before climbing toward the Bomb corridor.',
+      'Corridor of Fools — Burn the vine wall off the first split to reach a chest. The straight corridor has Bombs and more loot; the exterior path to the right has two Dark Vents whose fallen pillars form bridges. Both routes meet at the next Cube. Soul Shield a Bomb’s Fire and send it back to force Self-Destruct; step away before it explodes.',
+      'Fire barrier — Open the chest past the Cube for a Mace and Mage access. Equip Mage and cast Water on the fire blocking the corridor. Check the chest beyond the barrier before taking the large doors.',
+      'Shrine of Bygone Light — Take the lower stairs and break the Dark Vent to drop a pillar across to a chest. Knock the Bomb off the upper ledge onto the wolves below, finish the pack, and check the ground-floor chest by the far stairs. Through the upper door, lower the ladder back to the second Cube and take the Lance chest before leaving.',
+      'Pathway to Rebellion — Cross the bridge, take the farther right turn at the top of the stairs for a chest, then backtrack to the nearer turn. Break the three Dark Vents to bring down the tower bridge; the smaller Vents can be removed first to thin the waves. Cross to the Cube and check the chest by the stairs.',
+      'Tower of Fate — Defeat the Skeletons and open the small room across the hall for the Key to Fate’s Doors. Be ready for the Skeleton and bat ambush on the way out. The room to the right of the silver double doors has an optional Tonberry and chest. Use the key at the double doors, collect Fool’s Missive XXVI to the left of the boss stairs, then use the final Cube and check the chest to its right.',
+      'Return to the map — Defeat the guardian to unlock Swordfighter and recruit Neon. Go to Cornelia, speak to Lagone and leave the castle, then view the Cornelia Bridge event to open Pravoka Seagrot and the Chaos Shrine side mission Azure Memories: The Betrayer.',
     ],
     pickups: [
       {
@@ -25,9 +29,9 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'job',
       },
       {
-        id: 'sm-08',
-        name: 'Azure Memories: The Believer',
-        location: 'Unlocks at Pravoka Seagrot upon clearing Mission 1',
+        id: 'sm-09',
+        name: 'Azure Memories: The Betrayer',
+        location: 'Chaos Shrine — available after Illusion at Journey’s End and the Cornelia Bridge story event',
         category: 'side-mission',
       },
     ],
@@ -35,14 +39,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     boss: {
       name: 'Chaos Advent',
       spoilerAlias: 'Chaos Shrine Boss',
-      phases: '2 phases (Phase 2 adds Blazing / Frost / Bolt elemental blade buffs)',
-      keyAttacks:
-        'Blaze / Frost / Lightning imbued sweeps, Soul-Shieldable Fireball / Ice Spike projectiles, and unblockable red-flash Soul of Chaos grab.',
-      recommendedJobs: 'Swordfighter (Interception) + Mage or Swordsman',
+      phases: '2 phases (Firebringer → Ice Sword)',
+      keyAttacks: 'Blaze, Firebringer, Inferno, Ice Sword, Stinger II, Blizzaga, and unblockable Fiery Hold.',
+      recommendedJobs: 'Swordsman or Duelist + Mage (Water and Fire)',
       strategy: [
-        'Soul Shield the telegraphed melee slashes to build Max MP, then counter immediately with Spinning Slash or Swordfighter combos.',
-        'In Phase 2, Soul Shield the elemental projectiles to steal Instant Abilities and fire them right back to shred the boss Break Gauge.',
-        'Sidestep or dodge backward on every red unblockable charge before closing in for the Soul Burst finish.',
+        'The Boss Almanac lists Holy as a weakness; bring it if you have it on a replay. On the first clear, Soul Shield measured sword hits for MP and use Mage’s Water to strip Firebringer.',
+        'Soul Shield Blaze fireballs and bank the Blaze Instant Ability. When Phase 2’s Ice Sword forms, throw Blaze back to melt the blade and punish the opening; Mage’s Fire also works.',
+        'Dodge sideways when Fiery Hold flashes red. If Ice Sword is still up, be ready to evade the extra ice wave after Stinger II and back away from Blizzaga.',
       ],
       rewards: 'Swordfighter access, Pravoka Seagrot, Trophy: Hopes and Dreams',
     },
@@ -59,10 +62,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Navigate the bioluminescent pirate caverns of Pravoka Seagrot to confront Captain Bikke, obtain the ship, and unlock the Marauder job.',
     steps: [
-      'Descend through the flooded limestone caverns modeled after FF14 Sastasha Seagrot, prioritizing Sahagin casters and Bomb enemies before they self-destruct.',
-      'Equip an Axe drop (or clear the mission) to unlock the Marauder basic job and its chargeable Upheaval strike.',
-      'Use the explosive barrels in the pirate quarters to clear ambushes and kick down ladders to link the 2nd and 3rd Cubes.',
-      'Defeat Captain Bikke in the harbor cove to unlock The Western Keep and Azure Memories: The Betrayer at Chaos Shrine.',
+      'Seagrot entrance — From the first Cube, break or burn the spiderwebs and be ready for Black Widows dropping from them. Take the left branch by the orange coral for a chest, then return to the main cave and break the web blocking the second Cube.',
+      'Plunderers’ Promise — Past the first pirates, ignite red barrels with Fire or a stolen Molotov from a safe distance. Turn left after the gate and smash the crates to find the side passage. Take the chest at the ledge, then return to the fork for the Tonberry, Skeletons and another chest. Drop back to the pirate path and follow it to the third Cube.',
+      'Pirate’s Key — Drop from the ledge beside the locked door and break the Ravenous Coeurl’s whiskers to stagger it. Its key opens both the return gate to the Cube and the onward gate. The second wolf cage has a chest; look behind the crates on the next stretch for another.',
+      'Azure Anchorage — Facing the ship, take the dock spur to a chest and break the crates to enter the side cave for another. Follow the cliff away from the ship to the Cube and the Katana chest for Ronin.',
+      'Coral Lane — Take the left fork past the web; check the right-hand dead end and the side cave near the Bomb for chests, then Soul Burst both Dark Vents to open the exit.',
+      'Luminescent Lake — Open the chest before the Cube. From the Cube, wade right to the glowing coral tree for Fool’s Missive IX, then return and climb the ropes. Continue through the spiders, wolves and Sahagin to the upper Anchorage.',
+      'Boarding — Break both remaining Dark Vents: the first pillar bridges back to the Anchorage Cube, the second leads onto the ship. Refill before boarding. Beat Bikke, take the Axe for Marauder, and return to the map for The Western Keep and Azure Memories: The Believer.',
     ],
     pickups: [
       {
@@ -72,23 +78,22 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'job',
       },
       {
-        id: 'sm-09',
-        name: 'Azure Memories: The Betrayer',
-        location: 'Unlocks at Chaos Shrine after completing Mission 2',
+        id: 'sm-08',
+        name: 'Azure Memories: The Believer',
+        location: 'Pravoka Seagrot — unlocks after completing The Journey Begins',
         category: 'side-mission',
       },
     ],
     inlineEnemies: ['Captain Bikke'],
     boss: {
       name: 'Captain Bikke',
-      phases: '2 phases (Phase 2 adds pirate reinforcements and wider axe cyclones)',
-      keyAttacks:
-        'Spinning axe whirlwind, jumping overhead slam, unblockable red-flash Brutal Tackle, and Phase 2 pirate adds.',
-      recommendedJobs: 'Pugilist / Duelist + Mage (Fire/Thunder)',
+      phases: 'Single phase with party-size-dependent pirate summons',
+      keyAttacks: 'Assist summons pirates; Rush orders them to attack. Upheaval, Moon Slash, Spin, Molotov, and unblockable Yo Ho Ho! grab.',
+      recommendedJobs: 'Pugilist or Duelist + Mage or Lancer',
       strategy: [
-        'Bikke has slow recovery after his jumping axe slam—dodge under or Soul Shield the impact, then unload high-break attacks on his back.',
-        'In Phase 2, clear the summoned pirates quickly with AoE spells or Soul Bursts to refill MP and avoid off-screen staggers.',
-        'Watch the startup yell before his unblockable tackle; dodge sideways rather than holding Soul Shield.',
+        'Clear the pirates when Assist brings them in; Soul Burst them for MP before Rush sends them after you. The pirate count scales with party size, not a phase transition.',
+        'Soul Shield single axe blows or Molotov, but guard or step out of the multi-hit Spin. Punish the pause after Upheaval or Ground Pound.',
+        'Evade Yo Ho Ho! to the side when the red grab cue appears.',
       ],
       rewards: 'Pirate Ship access, Marauder unlock, Trophy: The Pirate’s Way',
     },
@@ -103,12 +108,14 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     location: 'The Western Keep',
     ffHomage: 'FF2 — Castle Palamecia',
     summary:
-      'Storm the arrow-swept ramparts of The Western Keep to meet the Dark Elf King and break the Black Knight in the throne hall.',
+      'Get the keys to the keep, turn its ballista against a barricade, and reach the Black Knight in Demonshold.',
     steps: [
-      'Sprint between battlements during volleys from the fire-arrow archers; wait for the fiery barrages to finish before crossing exposed bridges.',
-      'Push inside the castle ramparts to eliminate the archer squads from behind and lower the interior portcullis gates.',
-      'Watch for dark-armored knights and Griffons in the central courtyard; Soul Shield Griffon wind blasts to fire Instant Abilities back.',
-      'Defeat the Black Knight in the grand chamber to unlock Refrin Wetlands and Azure Memories: The Overconfident.',
+      'Betrayal’s Roost — From the Cube, clear the first-floor hall of Skeletons, crossbow Goblins and the Harpy to reach the Key to Betrayal’s Roost chest. Go up the stairs; the spider room has a chest and a shortcut back to the Cube. Take the remaining upper door and use the key.',
+      'Hall of Traitors — Check the first left branch for a chest, then pass the Shadows and Skeletons. After the Coeurl, break the sword-marked wall next to it for a hidden chest. Continue to the Cube before the open ramparts.',
+      'Crimson Ramparts — Loot the chest up the first left tower. Move between cover as the ballista reloads; lure a shot into the wooden barricade at the blocked tower, then climb for a chest. Climb the other tower with the Harpy and drop through the broken side. Pass the Coeurl to reach the Cube outside the locked Demonshold gate.',
+      'Outer wall — Continue past the locked gate, using cover when crossing the two exposed bridges. Check the chest behind a wooden wall and the two chests beyond the second bridge. Take the ladder down, drop across the rooftops and climb two ladders to the Cube below the ballista. Climb above it and break the Dark Vent to stop the shots.',
+      'Trove of Tears detour — Take the ladder down beside the ballista Cube. Beat the Griffon Queen to get the Key to the Treasury, then open the tower behind it for three chests and Fool’s Missive VII. Return to the Cube.',
+      'Demonshold — Climb toward the stopped ballista, then descend the other ladder and cross the roofs and bridge. Check the upper ladder and lower ledge for chests before entering the tower. Loot the Tower Key past the Skeletons and Shadow, open the portcullis back to the lower Cube, and take both lifts up to the final Cube and Black Knight. The clear opens Refrin Wetlands and Azure Memories: The Overconfident.',
     ],
     pickups: [
       {
@@ -121,14 +128,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Black Knight'],
     boss: {
       name: 'Black Knight',
-      phases: '2 phases (Phase 2 mounts his spectral steed Nightmare)',
-      keyAttacks:
-        'Phase 1: sweeping halberd arcs and dark shockwaves; Phase 2: galloping lance charges, Nightmare stomp, and unblockable Stampede.',
-      recommendedJobs: 'Lancer / Warrior + Black Mage (Thunder/Water)',
+      phases: '2 phases (mounted first, then on foot with phantoms)',
+      keyAttacks: 'Mounted: Rush, Squash, Hind Leg Kick, Trample. Dismounted: spear combos, Windstorm, Summon Phantoms.',
+      recommendedJobs: 'Marauder or a mace job + Mage or Black Mage (Earth/Wind)',
       strategy: [
-        'In Phase 1, stay at mid-range to bait his two-hit halberd combo, Soul Shield the second swing, and punish with combo abilities.',
-        'In Phase 2, lock onto the mounted knight and strafe perpendicular to his Nightmare charges; Soul Shield his dark lance wave for instant counter-damage.',
-        'Hit his rear flank immediately after Nightmare rears up to break his gauge rapidly.',
+        'Use Strike or Earth against the mount. Approach from the flank, dodge the red horse attacks, and Soul Shield Trample to use its Earth shockwave against the boss.',
+        'On foot, the knight uses longer spear strings. Guard or evade through the early hits rather than draining Break before the finisher.',
+        'Steal Windstorm with Soul Shield and cast it through the phantoms before they turn into unblockable projectiles.',
       ],
       rewards: 'Refrin Wetlands unlock, Trophy: The King of the Dark Elves',
     },
@@ -147,10 +153,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Manipulate weather orbs across the sunlit marshland to lower waterfalls, grab the first hidden Purple Orb, and shatter the Elemental Core.',
     steps: [
-      'Activate the weather orbs to shift between rain and clear skies—sunny weather dries waterfalls to open passages while rain alters enemy elemental vulnerabilities.',
-      'PURPLE ORB #1: After using the 2nd weather orb to stop the rain and walking past the dried waterfall, take the left fork to the clearing with the first Dark Vent.',
-      'To the right of that Dark Vent (next to a bright rainbow crystal), drop down the ledge/rope into the hidden cave, defeat the Tonberry at the back, and touch the dark-purple Memory Memento orb to unlock Bound by Crimson Memories (Chaos Shrine).',
-      'Advance past the marsh platforms and defeat Elemental Core / Fused Elemental to unlock Crystal Mirage and Indigo Memories: The Damned (which awards Smith’s Hammer I).',
+      'Primeval Forest — Use the first weather orb to make it rain and form a bridge. Check the chest to the right across it and the branch chests past the Crawlers. At the upper fork, lower the rope by the chest to the starting Cube. Then use the second weather orb to stop the rain and dry the waterfall.',
+      'Purple Orb #1 — Enter the dried passage and take the left path to the Dark Vent with a Griffon Queen and Crawlers. Break the Vent and take the chest. Drop from the ledge to its right by the rainbow crystal; pass the ordinary loot orb and chest in the cave, defeat the Tonberry at the back, and touch the Memory Memento for Bound by Crimson Memories. Return to the clearing and cross the fallen tree to the next Cube.',
+      'Pass of the Branded — Make it rain to cross the branch bridge. Destroy the Dark Vent beyond the Coeurl, clear the elemental pool and check the chest on the right. Lower the rope above the weather orb, climb down to clear the sky, then climb back up and drop through the opening ahead. Follow the cave through the next chest detour and up the rope, check the left branch for a chest, and go to the next Cube.',
+      'Valley of Distant Defiant Thunder — Turn on rain to form the crossing. Keep off puddles when lightning strikes; they stun and damage anything standing in them. Look right after the first short ramp for Fool’s Missive X. Stop the rain at the next orb, take the ledge down, then check the chest off the rising path. Climb the rope at the end of the cave, make it rain again and cross to the Cube.',
+      'Cradle of Radiant Reefs — From the Cube take the right-hand loop; climb the rope before the weather orb for a chest, clear the weather and lower the return rope. Descend by the Cube on the newly opened side. Check the right loot ledge and the left chest before the final Cube, then drop to the Elemental Core arena. The clear opens Crystal Mirage and Indigo Memories: The Damned.',
     ],
     pickups: [
       {
@@ -170,14 +177,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Elemental Core'],
     boss: {
       name: 'Elemental Core',
-      phases: '2 phases (Phase 1: Fire & Ice Cores; Phase 2: Fused Elemental)',
-      keyAttacks:
-        'Fireball / Blizzard streams, spinning tether beams, and Phase 2 AoE elemental explosions + unblockable Flare/Freeze bursts.',
-      recommendedJobs: 'Red Mage / Black Mage + Warrior or Pugilist',
+      phases: '2 phases (Lahmu and Lahamu → Fused Elemental)',
+      keyAttacks: 'Scorching Flames, Bubble Nova, Dance of Death; then Splatter, Conflict, Crack and unblockable Eagle’s Talon.',
+      recommendedJobs: 'Mage or Black Mage + Lancer or Warrior',
       strategy: [
-        'In Phase 1, Soul Shield Fire Core attacks and fire the stolen Instant Ability at the Ice Core (and vice versa) for massive Break damage.',
-        'Focus one core down first or keep both low so Phase 2 starts cleanly without double-beam pressure.',
-        'In Phase 2, keep mobile during Fused Elemental’s rotating lasers and punish heavily during its brief recovery after each AoE slam.',
+        'Soul Shield Scorching Flames or Bubble Nova; use Fire against Lahamu (Water) and Water against Lahmu (Fire) rather than firing back at the same spirit.',
+        'Fully deplete one spirit to expose the Core. Land a short combo before it recovers and heals the spirits; don’t split your damage once both are active.',
+        'Give the Fused Elemental’s puddles a wide berth before Conflict detonates them. Soul Shield Crack and use it to clear puddles when you need space. Dodge Eagle’s Talon.',
       ],
       rewards: 'Crystal Mirage unlock, Trophy: Distortion’s Progeny',
     },
@@ -194,12 +200,15 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     orbWarning:
       'PURPLE ORB #2 INSIDE! In Hall of the Brave, reach the round tower staircase right before the top floor / The Conduit. Go around the right side of the stairs and drop down 3 floating crystal platforms for Scarlet Memories: The Savior.',
     summary:
-      'Ascend the prismatic spires of Crystal Mirage, disable crystal barriers, collect Purple Orb #2 on the floating platforms, and vanquish the Chimera.',
+      'Get the Proto Cube, use Magic Prisms to clear the tower’s crystal barriers, and collect Purple Orb #2 before Chimera.',
     steps: [
-      'Climb the translucent corridors while shattering the glowing barrier crystals that seal pathways and elevators.',
-      'Be careful of Cactuars and Shadow enemies in side alcoves—defeating a Cactuar early clears the No Escape trophy.',
-      'PURPLE ORB #2: In Hall of the Brave, locate the circular tower with the winding staircase leading up to The Conduit. Before ascending, circle to the right side and drop down three successive floating platforms to touch the Purple Orb unlocking Scarlet Memories: The Savior (The Western Keep).',
-      'Ride the upper elevator to the summit and defeat Chimera to unlock The Flying Fortress.',
+      'Hall of the Worthy — From the entrance Cube, check the right-hand balcony and side stairs for chests. Follow the opposite stairs through the Antechamber of Radiance; check the first side room and the room with Shadows hiding by its door. In Sunken Passage, use the elevator beyond the Griffon to open a shortcut to the entrance.',
+      'Cloister of the Burdened — Circle behind the Mad Ogre and break its weak spot while allies draw its attacks. Pick up its Proto Cube, set it on the pedestal beside the inactive pink platform and take the teleporter to the Hall of the Brave.',
+      'Lower Floor — Rotate the first Magic Prism toward the blocking crystal. Hit it with magic or an elemental combo, or bait the Fire Elemental into it, to fire the beam. Go up the ramp, then follow sparkles from the loot orb across the invisible bridges for the Griffon and two chests. Return across the bridges and check the alcove before the stairs.',
+      'Ground Floor — Ride the side elevator to link back to the lower Cube. Take the invisible ramp left of the next stairs to smash the crystal directly, or break the Ogre Dark Vent and rotate and fire the Prism beyond it to open that same path. Check the lower ledges for ordinary loot, then rotate the next Prism to expose the twin chest platforms.',
+      'Purple Orb #2 — Before climbing the winding tower stairs toward the top floor, go around their right side to the end. Look down and drop right from platform to platform: the first has a chest, the third has the Memento for Scarlet Memories: The Savior. Drop once more and use the earlier route back up.',
+      'Top Floor — Use the invisible ramp on the left to destroy the first crystal, or rotate and shoot the Prism. Rotate and fire the next Prism to hit the distant crystal. Ride the lift once to make the return shortcut, then take the stairs toward The Conduit.',
+      'The Conduit — At the split at the top of the stairs, take the Tonberry and chest branch before proceeding. Break the Dark Vent with the Ogre, check the room’s left chest and collect Lufenian Report #10 just to the left past the Vent. Use the last Cube before the doors to Chimera. The clear unlocks The Flying Fortress.',
     ],
     pickups: [
       {
@@ -213,14 +222,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Chimera'],
     boss: {
       name: 'Chimera',
-      phases: '2 phases (Phase 2 chains Lion Fire, Dragon Ice, and Ram Lightning assaults)',
-      keyAttacks:
-        'Lion’s Breath (Fire), Dragon’s Breath (Ice), Ram’s Thunder, tail poison whip, and unblockable pounce.',
-      recommendedJobs: 'Void Knight (Runic) or Knight + Black Mage / Dragoon',
+      phases: '2 phases (flying first, then grounded with additional heads)',
+      keyAttacks: 'Dark Cannon, Thundara, Silencing Stare, Earthbreaker; then Flame Breath, Dragon Bite and Deadly Chorus.',
+      recommendedJobs: 'A slashing weapon + Mage, Lancer or Void Knight',
       strategy: [
-        'Each head telegraphs its element clearly—Soul Shield the breath cones to steal high-break elemental spells and throw them back.',
-        'Void Knight’s Runic absorbs every elemental breath in Phase 2 and converts them into a devastating slashing wave.',
-        'Stay diagonally off its front paw to avoid the tail whip while keeping clear of the unblockable Lion lunge.',
+        'Slash the snake tail to shut off Silencing Stare and its rear breath until Regenerate. Keep clear of the landing when Earthbreaker flashes red.',
+        'From range, steal Dark Cannon with Soul Shield and turn it back on the Chimera to force an opening. From melee, work its flank rather than standing in front of the main head.',
+        'Phase 2 removes Flight but adds a Water-breathing dragon head and a Fire-breathing goat head. Back out of Deadly Chorus or steal Flame Breath, then attack the heads to disable them.',
       ],
       rewards: 'The Flying Fortress unlock, Trophy: A Landscape of Memory',
     },
@@ -235,12 +243,14 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     location: 'The Flying Fortress',
     ffHomage: 'FF4 — Tower of Babil',
     summary:
-      'Infiltrate the mechanized sky spire of The Flying Fortress and defeat Tiamat, Fiend of Wind, to open both the Fire and Earth story branches.',
+      'Use the crystal switches to route power between elevators and security barriers, then choose your first crystal branch after Tiamat.',
     steps: [
-      'Fight through mechanical turrets, Nightmare steeds, and elevated walkways inspired by FF4 Tower of Babil; disable security shutters at control consoles.',
-      'Use Lightning spells or Soul Shield stolen laser blasts against automated defenses to clear corridors safely.',
-      'Unlock the elevator shortcut back to the final Cube before entering the Wind Crystal chamber.',
-      'Defeat Tiamat to claim the Wind Crystal, unlock Scarlet Memories: The Erudite (Crystal Mirage), and open both Branch A (Wicked Arbor → Mount Gulg) and Branch B (Hallowed Massif → Cavern of Earth).',
+      'Proudfeather Gate — Use the Cube, pass the Guardians, and activate the red crystal beside the first elevator. Blue means the switch is powered; step onto the lift control to ride up.',
+      'Sanctum of the Triumphant — Switch off the first electrical wall. Pass the inactive lift to the switch at the far end and turn its power on; this also turns on the turrets and electrical walls. Use the barriers for cover and run back to ride the lift to the next Cube.',
+      'Den of Light and Dark — Use magic or a stolen Acid against the Flans. At the Flan corridor split, take the side elevator while its switch is blue for a room of Guardians and an optional Tonberry; the far end holds two chests and Lufenian Report #1. Ride back and check the later switch: off opens a route back to the Cube, on powers the lift that continues.',
+      'Spiteful Barrow — Break the Grenade Dark Vent to form a ramp. Turn off the barrier at the next switch and drop down. Defeat the Ogre and Guardians below, power the crystal in the middle of the room, and ride the elevator to the Cube.',
+      'Chamber of Acceptance — Turn off the gun circuit to loot the chest. Take the other branch and use the console to lower a platform back to that switch. Turn power on again, cross the shortcut and use the powered elevator to reach Satellite Boulevard.',
+      'Satellite Boulevard — Check the chest behind the last lift and use the Cube. Step on the lift’s red floor panel to start Tiamat. Afterward, talk to Sophia and choose Fire (Wicked Arbor → Mount Gulg) or Earth (Hallowed Massif → Cavern of Earth) to do first. Both are required; Scarlet Memories: The Erudite also opens.',
     ],
     pickups: [
       {
@@ -253,14 +263,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Tiamat'],
     boss: {
       name: 'Tiamat',
-      phases: '2 phases (Phase 2 adds Macro Burst regeneration—Break Gauge destruction is mandatory!)',
-      keyAttacks:
-        'Tri-Disaster, Tempest, Whirlwind, Gale Slash, tail spin, and Phase 2 Macro Burst (full HP heal unless Break Gauge is reduced to 0).',
-      recommendedJobs: 'Berserker / Marauder / Dragoon + Sage or Void Knight',
+      phases: '2 phases (Phase 2 adds Regenerate and Tri-Disaster)',
+      keyAttacks: 'Tempest, Breath, Macro Burst (beam volley), Tri-Disaster and Regenerate (HP and heads).',
+      recommendedJobs: 'Slashing weapon + Mage or Sage (Ice), or Void Knight (Runic)',
       strategy: [
-        'Tiamat’s Phase 2 heals back to full HP via Macro Burst if you only drain HP—focus relentlessly on reducing her Max Break Gauge.',
-        'Cutting off her heads with high-break weapon abilities or charged Axe swings temporarily interrupts her breath attacks and drops her Max Break cap.',
-        'Soul Shield Whirlwind and Tri-Disaster projectiles to fuel continuous Lightbringer bursts until you trigger the Soul Burst finish.',
+        'Hit the grouped heads with Slash or Ice when they drop low. Breaking heads reduces max Break and opens a punish window.',
+        'Phase 2’s Regenerate restores health and lost heads. Keep taking down max Break instead of trying to win by HP damage alone.',
+        'Soul Shield Tempest to steal it; aim the return gusts at the heads. If you have Void Knight, use Runic on the beam attacks and counter.',
       ],
       rewards: 'Wind Crystal, Fire & Earth Branches unlock, Trophy: The Wind’s Light',
     },
@@ -279,10 +288,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Burn through toxic overgrowth in The Wicked Arbor (Fire Branch 1), grab Purple Orb #3 in Cave of Dying Light, and topple the Great Malboro.',
     steps: [
-      'Fire & Earth branches can be tackled in either order; Fire Branch starts here. Destroy glowing purple poison plants to dissolve vine barriers blocking forest paths.',
-      'Equip Paladin 400% later in postgame or pack Esuna / White Mage remedies for Poison and Paralysis pools.',
-      'PURPLE ORB #3: Inside the Cave of Dying Light (before the 3rd Cube), find the chamber with a hole in the floor and a poison flower high on a ledge. Snipe the flower with a ranged spell/ability (or drop through the hole and loop up past the guarding Tonberry) to wither the ground-floor vine wall and claim the Purple Orb for Indigo Memories: The Humiliated (Refrin Wetlands).',
-      'Defeat Great Malboro in the bog clearing to unlock Mount Gulg.',
+      'The Verdant Shore — On the Fire branch, follow the waterfall path from the Cube past Goblins and Flans. Climb the rope at the end. The water in the stump restores HP once per Cube rest; use it before entering Bandits’ Corpse if needed.',
+      'Bandits’ Corpse — Take the left ramp for a chest. Beyond it, destroy the giant flower from outside its poison cloud and break the wilted roots to reach the next Cube. Check the right branch for another chest, then take the uphill route and break the flower beyond the Malboro. Lower the rope at the fork to link back to the first Cube before taking the other branch.',
+      'Judgement Knoll — From the healing stump, take the right path and check behind the tree at the next split for Fool’s Missive XV. The Flan Prince branch loops past chests back to the stump. From there take the path beside the vine wall, break the flowers blocking the way and open the shortcut back to the healing water. Enter the cave beyond the chest branch.',
+      'Cave of Dying Light / Purple Orb #3 — In the Silver Lobo room, the left path leads to the pre-boss Cube; the hole on the right leads under the high-ledge flower. Either snipe the flower from the room or drop down, take the chest by the tree and loop up past the Tonberry to destroy it. Drop back beside the hole and smash the wilted vine wall for Indigo Memories: The Humiliated.',
+      'Great Malboro — Return to the Cube, bring Fire and an ailment answer such as Chakra, and drop into the arena. Clearing the mission opens Mount Gulg.',
     ],
     pickups: [
       {
@@ -296,14 +306,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Great Malboro'],
     boss: {
       name: 'Great Malboro',
-      phases: '2 phases (Phase 2 expands Bad Breath cones and tentacle slams)',
-      keyAttacks:
-        'Bad Breath (multi-ailment cone), Tentacle Whip, Bile Spit, and unblockable Swallow lunge.',
-      recommendedJobs: 'Black Mage / Sage (Fire) + Berserker or Red Mage',
+      phases: '2 phases (breakable arms → armless opening, then regrowth)',
+      keyAttacks: 'Ensnare, Bite, Sticky Goo, Innate Regeneration; then Tongue Tied, Roll, Regenerate and Really Bad Breath.',
+      recommendedJobs: 'Mage or Black Mage (Fire) + a slashing weapon',
       strategy: [
-        'Great Malboro is heavily weak to Fire—spam Firaga or Fire-enchanted Tyrant strikes to burn through both HP and Break.',
-        'Sprint behind its rear whenever it inhales for Bad Breath; never try to tank multi-ailment mist head-on.',
-        'Soul Shield the Bile Spit projectiles and toss them back while keeping allies topped off against Poison.',
+        'Use Fire magic or a Fire weapon. Break the large tentacle arms to shorten its reach, reduce max Break and create an opening. Sticky Goo applies Protect and Shell; Innate Regeneration heals it and can restore the arms.',
+        'Ensnare grabs from below repeatedly. Keep dodging through the full string of underground strikes before closing on an arm; the sidestep after Bite is another good punish.',
+        'Phase 2 opens without the large arms. Dodge the red Tongue Tied grab and move clear of Roll. Once it regrows the arms, watch for the ceiling hang, ailment breath and downward slam; keep targeting the arms for openings.',
       ],
       rewards: 'Mount Gulg unlock, Trophy: Vague Remembrances',
     },
@@ -320,12 +329,14 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     orbWarning:
       'PURPLE ORB #4 INSIDE! On Path of Destiny past the goblin rolling a boulder down the ramp, climb to the treasure chest at the top and drop off the gap immediately to the left of the chest to grab Indigo Memories: The Deceived.',
     summary:
-      'Descend the volcanic shafts of Mount Gulg (Fire Branch 2), pick up Purple Orb #4 off the boulder ramp, and extinguish Marilith, Fiend of Fire.',
+      'Destroy the statues that feed the lava crossings, pick up Purple Orb #4 off the boulder ramp, and defeat Marilith.',
     steps: [
-      'Use Water or Ice magic to cool magma streams and extinguish flame vents blocking narrow volcanic corridors.',
-      'PURPLE ORB #4: On the Path of Destiny, advance past the goblin pushing a giant boulder down the sloped ramp. Reach the treasure chest at the top of the stairs, then drop down the ledge immediately to the left of that chest to follow a hidden side ledge to the Purple Orb resting on a pillar, unlocking Indigo Memories: The Deceived (The Wicked Arbor).',
-      'Watch out for Bomb ambushes near the final descent and activate the 3rd Cube outside the caldera.',
-      'Defeat Marilith to restore the Fire Crystal and unlock Indigo Memories: The Trapped (rewards Smith’s Hammer II).',
+      'Chamber of the Lonely Lion — Check behind the starting crates for a chest. Use the Cube, then climb the right stairs at the first lava pool and break the source statue. Cross the cooled path; a Soul Burst can clear small magma puddles, but the large pools need their statues destroyed.',
+      'Path of Trials — Take the chest by the entry, then Soul Burst the wolf-spawning Dark Vent on the door to reach the next Cube. The Vent beyond that Cube is still cut off by lava; use the side stairs to enter Souleater Pyroduct instead.',
+      'Souleater Pyroduct — Take the chest branch up the stairs, then drop below the stone bridge and break the wall under the banner. Climb the ladder inside for Lufenian Report #4, then drop back to the bridge. Cross it, move aside when the Goblin rolls a boulder down the stairs, and smash the lava statue at the top. Backtrack across the cooled floor to break the Dark Vent blocking the onward door.',
+      'Path of Destiny / Purple Orb #4 — Take the chest on the slope and sidestep the next boulder. At the chest atop the stairs, break the crate on its left and drop onto the lower shelf for the Memento for Indigo Memories: The Deceived. Return up the stairs, break the next statue, and descend to the Dark Vent spawning an armored horse and Grenades. Clear it and climb to the next Cube.',
+      'Cavern of Dreamers — Take the upper loop around the lava instead of approaching the remote Vent yet. Check the chest branch off the slope, then go down the ladder and break the side wall for the Tonberry passage and its chests. Return to the lower main path, climb the ladder to the source statue and chest, then break the statue to open the floor route.',
+      'Caldera approach — Lure the Neutron Bomb away and break its Dark Vent; don’t wait for Self-Destruct, as it casts Flare and survives. Dodge the last boulder, climb to the chest and final Cube, and defeat Marilith. Back on the Flying Fortress, speak to [[SPOILER:the Dark Elf|Astos]] and use the panel. The clear unlocks Indigo Memories: The Trapped and leads to the Earth branch or To Remember, depending on which crystals you have.',
     ],
     pickups: [
       {
@@ -345,14 +356,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Marilith'],
     boss: {
       name: 'Marilith',
-      phases: '2 phases (Phase 2 ignites the arena and adds rapid 6-sword blitzes)',
-      keyAttacks:
-        'Rapid 6-blade flurry, Flame Gaze (petrifying/stunning stare), Sword Rain, and unblockable Constriction grab.',
-      recommendedJobs: 'Void Knight / Knight + Ninja (Utsusemi) or Sage (Water/Ice)',
+      phases: '2 phases (physical blade strings → fire-imbued attacks)',
+      keyAttacks: 'Raining Swords, Rakshasa Slash, Asura, Stone Gaze; then Flaming Fury and Inferno.',
+      recommendedJobs: 'Sword and shield or a fast weapon + Void Knight (Runic)',
       strategy: [
-        'Marilith is lightning-fast—use Ninja’s Utsusemi shadows or rhythmic Soul Shields during her multi-hit sword flurries to skyrocket Max MP.',
-        'Break her tail or hit her with Water/Ice spells to stagger her out of fiery combos.',
-        'Dodge sideways immediately on her unblockable lunge and never stand in lava pools during Phase 2.',
+        'Guard or dodge the rapid multi-sword strings instead of Soul Shielding every hit. On Asura, defend the early waves and Soul Shield the delayed final cross-slash to steal the move.',
+        'Punish after a tail slam and keep targeting the tail until the break knocks her down. Water is useful for damage, but don’t rely on a spell to guarantee a tail stagger.',
+        'In Phase 2, fire damage chips through a normal guard. Dodge the rush and use Void Knight’s Runic to absorb flame magic such as Inferno or the fire-imbued Asura, then counter during recovery.',
       ],
       rewards: 'Fire Crystal, Smith’s Hammer II mission unlock, Trophy: The Fire’s Light',
     },
@@ -367,25 +377,25 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     location: 'Hallowed Massif',
     ffHomage: 'FF10 — Mt. Gagazet',
     summary:
-      'Traverse the frozen switchbacks and avalanche zones of Hallowed Massif (Earth Branch 1) and shatter the Dragon Zombie atop the glacier.',
+      'Follow the avalanche paths of Hallowed Massif, collect Fool’s Missive VIII, and break the three emblems protecting the Dragon Zombie’s arena.',
     steps: [
-      'Watch the mountainside ledges for snowballs and ice boulders rolling down switchbacks; duck into rock alcoves until the slope clears.',
-      'Melt fragile ice walls with Fire spells or heavy weapon attacks to open shortcuts and treasure rooms.',
-      'Note that the side mission Azure Memories: The Stymied appears on the map at Hallowed Massif, but its Purple Orb is found inside the next mission (Cavern of Earth).',
-      'Defeat Dragon Zombie at the snowy summit to unlock Cavern of Earth.',
+      'Wayfarers’ Reverie — From the first Cube, climb past the Silver Lobos. Smash the ice wall to the right of the first pack for loot. Clear the wolf Dark Vent and let the snow wall collapse from a safe distance. Break the exposed ice wall for the optional cave through Sacrifice’s End; its loot path rejoins the uphill route. The exposed ice bridge on the other path can collapse, so take the solid path if skipping that drop.',
+      'Blessed Trials — Above the next Cube, pass the Ogre and Silver Star Lobo and wait for the next avalanche to uncover the cave. Take the first right for a chest; at the later split take the right dead end, clear the bats and Dark Skeletons, and collect Fool’s Missive VIII. Return to the fork and continue past the Wind Elementals and Ogre.',
+      'Terminus of Calamity — Watch the cliff rim in the whiteout. If you take the collapsing ledge for the loot below, follow the cave and climb the ropes back up. Follow the cliff path to the Cube in the short cave, let the avalanche pass the Hippogriff, and clear the Vent on the gate into the Altar.',
+      'Altar of Weary Blades — Check the right-hand loot spurs and take the cave path to the Malboro and wall marked with three emblems. Destroy the two Dark Vents down the right-hand branches and the one down the left branch. Return to the collapsed wall and use the boss Cube beyond it.',
+      'Summit — Bring Holy damage and keep out of poison pools against Dragon Zombie. Cavern of Earth opens on clear; the Memento for Hallowed Massif’s side mission Azure Memories: The Stymied is in that next dungeon, not here.',
     ],
     pickups: [],
     inlineEnemies: ['Dragon Zombie'],
     boss: {
       name: 'Dragon Zombie',
-      phases: '2 phases (Phase 2 sheds flesh and spreads permanent poison zones)',
-      keyAttacks:
-        'Poison Breath, Tail Sweep, Ice/Dark dive bomb, and Phase 2 unblockable Zombie Bite + toxic puddles.',
-      recommendedJobs: 'Paladin (Holy Fang) / White Mage + Dragoon or Sage (Fire/Holy)',
+      phases: '2 phases (poison pools and rushes → burrowing attacks and breakable wing bones)',
+      keyAttacks: 'Poison Breath, Venomous Spin, Deadly Stomp, Spike Tail; then Lecherous Dive and Icefall.',
+      recommendedJobs: 'White Mage, Paladin or Sage (Holy) + a Strike weapon',
       strategy: [
-        'Exploit its strong Fire and Holy weaknesses—Paladin’s Holy Fang or Sage’s Firaga melts its Break Gauge.',
-        'Stay near its hind legs to dodge Poison Breath cones, then jump/dodge out whenever it telegraphs its 360-degree tail sweep.',
-        'In Phase 2, pull the boss onto clean snow away from lingering poison hazards before unleashing Lightbringer.',
+        'Use Holy; Dia spells also clear poison pools they hit. Fight from the side and back off when the dragon lifts its tail or telegraphs a red Rush.',
+        'Punish the head after Poison Breath. In Phase 2, target the wing bones to interrupt follow-ups and reduce its Break Gauge.',
+        'When it sinks into the floor, keep moving until it emerges. Soul Shield Icefall to return it if the dragon still has the wing to throw it.',
       ],
       rewards: 'Cavern of Earth unlock, Trophy: Phantom Memories',
     },
@@ -404,10 +414,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Survive moving Demon Wall traps in the sunken tomb of Cavern of Earth (Earth Branch 2), smash the secret wall for Purple Orb #5, and defeat Lich, Fiend of Earth.',
     steps: [
-      'Navigate sandstone corridors lined with trap switches and advancing Demon Walls inspired by FF12 Tomb of Raithwall; destroy Demon Walls aggressively before they pin you.',
-      'PURPLE ORB #5: From the 3rd Cube in the Aspirant’s Hallway, cross straight ahead through the doorway instead of heading downstairs and drop into a gauntlet of 3 moving trap walls. Smash all 3 walls, drop into the staircase room below, and break the cracked wall immediately to the left of the stairs to claim the Purple Orb unlocking Azure Memories: The Stymied (Hallowed Massif).',
-      'Prepare Curse / Holy tools for the final crypt.',
-      'Defeat Lich to restore the Earth Crystal and open Ruins of Machina (once both Fire and Earth branches are complete).',
+      'Threshold of Despair — Use the first Cube, smash coffins for loot and check the dead end before the bridge for a chest. Across the bridge, stay off red arrow plates and give wall-spears room. On the first stairs above the trap hall, lower the chain to the Cube, then take the far stairs down past the coffin room and the guarded chest branch.',
+      'Mausoleum of Heroes — Take the left stair and ladder around the mob below. From the upper balconies, topple cracked pillars onto the Malboro and Lobos. Open the upper shortcut gate. Take the stair bypass straight to the Cube or drop to break the Dark Vent and loot the central chest and a second chest behind the wall on its left.',
+      'Moving walls — Past the Cube, drop into each of the next two corridors and break its moving Demon Wall before it pushes you into the pit. Climb the ladder to open the return door to the Cube, then descend the stairs to Bridge to the Future.',
+      'Bridge to the Future — Clear the Earth Elementals before taking on the Cursed Griffon. Bait it beside a breakable pillar and topple it onto the armor, then use the dropped Key to the King’s Tomb. At the foot of the stairs, take the right branch to a chest and use the lift back to the first Cube. Return, take the other path, and smash the next moving wall for a chest and the way into Aspirant’s Hallway.',
+      'Aspirant’s Hallway / Purple Orb #5 — Use the Cube opposite the doorway, beyond the first chest and Wraith pit. Cross straight through that doorway rather than taking the stairs; drop and break all three advancing Demon Walls. Below the last wall, break the cracked stone immediately left of the staircase for the Memento for Azure Memories: The Stymied.',
+      'Report detour — At the split after the drop, check the straight chest branch and open the shortcut gate back toward the Cube. Continue through the Tonberry room. Before turning toward the purple-lit stairs, go straight past the Earth Elemental and floor trap; take the left exit to the two Silver Lobos and Lufenian Report #2.',
+      'Final crypt — Backtrack to the purple-lit route, check behind the stairs for loot, and break the Malboro Dark Vent before the room fills. At the next split, the lift leads to a chest and a return door to the upper mausoleum; the other path leads to the boss Cube. Beat Lich, use the Flying Fortress panel, and complete the Fire branch if it is still open; otherwise continue to Ruins of Machina.',
     ],
     pickups: [
       {
@@ -421,14 +434,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Lich'],
     boss: {
       name: 'Lich',
-      phases: '2 phases (Phase 2 summons Skeletons and spams Curse / Flare / Quake)',
-      keyAttacks:
-        'Curse (reduces Max Break Gauge), Death, Quake, Blizzaga, and Phase 2 Skeleton summons.',
-      recommendedJobs: 'Paladin / Sage (Fire & Holy) + Void Knight',
+      phases: '2 phases (caster with skeletons → close-range wing attacks)',
+      keyAttacks: 'Curse, Call of the Underworld, Earthquake, Flare, Bindga; then Putrid Ground and Terrifying Embrace.',
+      recommendedJobs: 'Sage or White Mage (Wind/Holy) + Void Knight',
       strategy: [
-        'Lich’s Curse debuff rapidly shrinks your Max Break Gauge—either dodge/Runic his dark clouds or run Holy/Fire rushdown to keep him staggered.',
-        'Soul Shield his elemental spells and immediately counter with Fire or Holy attacks, his two primary weaknesses.',
-        'In Phase 2, cleave down summoned Skeletons with AoE abilities for free Soul Burst MP recovery before resuming pressure on Lich.',
+        'Stay close during his long casts and use Wind or Holy. Curse cuts max Break; dodge the skulls or Soul Shield them. Defeated skeletons can fuel his Flare, which you can steal with Soul Shield.',
+        'Step out of Putrid Ground and dodge the red grab Terrifying Embrace. Use ranged Aero during his stationary casts instead of standing in the poison or committing into a wing combo.',
       ],
       rewards: 'Earth Crystal, Ruins of Machina unlock, Trophy: The Earth’s Light',
     },
@@ -445,12 +456,15 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     orbWarning:
       'PURPLE ORB #6 INSIDE! Near the end of the dungeon, on the cavernous bridge under fire from the giant laser cannon, weave between rock cover and grab the Purple Orb tucked behind the final large boulder right beside a small turret for Coral Memories: The Greedy.',
     summary:
-      'Breach the ancient Ronka defense grid in Ruins of Machina, snag Purple Orb #6 under laser fire (unlocking the fastest postgame farming mission!), and dismantle Cray Claw.',
+      'Restore power to the ruin’s lifts, shut down both cores feeding the bridge cannon, and take the Memento for Coral Memories: The Greedy.',
     steps: [
-      'Fight past clockwork automatons and security laser grids; Lightning magic deals massive Break damage to every machine in the facility.',
-      'Use elevated catwalks to flank automated turrets and open the lock doors leading toward the subterranean bridge.',
-      'PURPLE ORB #6: Past the Cube right before the long cavernous bridge where a giant laser cannon sweeps the road, sprint from boulder to boulder between beams. The Purple Orb sits behind the last large rock cover right next to a small gun turret before the cannon platform—touch it to unlock Coral Memories: The Greedy (Cavern of Earth), the fastest CHAOS/BAHAMUT chest-run farm in the game!',
-      'Destroy Cray Claw at the core to unlock Sunken Shrine and Azure Memories: The Sacrifice.',
+      'Entry — From the first Cube, take the right corridor and pull the lever. Return to the hall, circle the newly powered gun and break its energy source at the base. Step on the floor button at the locked door and take the right fork beyond it.',
+      'Traveler’s Trek — Go around the locked door on its left and drop down. At the junction, take the right passage past the Wraith and climb up to lower the ladder shortcut to the starting Cube. Return and take the other passage past the chest and Earth Elemental to the lever. Backtrack, disable the guns in the upper hall, step on the floor button and take the elevator to the second Cube.',
+      'Conflux of Worlds — Leave the next lever off while you climb the far ladders. Take the left room for the Tonberry, two chests and a ladder shortcut. Take the right room down to the Trooper and clear it before powering the room. Pull the lever, use the shortcut to bypass the reactivated Soldiers, and hit the floor button by the Trooper room to open the next elevator.',
+      'Monument to Fallen Warriors — Break the Dark Vent before its Coeurl and elementals crowd the room. Through its door, go down the stairs into Tomb of the Proud; pick up Lufenian Report #3 at the foot of the stairs and use the third Cube before the bridge.',
+      'Laser shutdown 1 — Move between rocks when the beam stops. Break the first side gun and climb the ladder on the back of its building. Follow the upper catwalks and ledges, checking the chest branches; at the next ladder, go straight past it, break the side gun and smash the exposed power core at the end of that branch.',
+      'Laser shutdown 2 — Return to that ladder and climb it. Follow the high path past the Soldier, down the next ladder, and past the Coeurl and side gun to destroy the other power core. Both cores must be gone before the large cannon stops. Return to the Cube or head back onto the main bridge.',
+      'Purple Orb #6 — On the main bridge past the third Cube, take the Memento behind the last large boulder by the small turret at the foot of the cannon approach. It unlocks Coral Memories: The Greedy at Cavern of Earth. Break the Dark Vent above the ramp rather than fighting successive Piscodaemon and Wraith spawns; the door leads to the last Cube and Cray Claw. Clearing opens Sunken Shrine and Azure Memories: The Sacrifice.',
     ],
     pickups: [
       {
@@ -470,14 +484,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Cray Claw'],
     boss: {
       name: 'Cray Claw',
-      phases: '2 phases (Phase 2 magnetizes the floor and activates sweeping beam cannons)',
-      keyAttacks:
-        'Tail Laser, Clamp Crush, Magnet pull, spinning saw rush, and unblockable Shockwave Slam.',
-      recommendedJobs: 'Black Mage / Sage (Thunder) + Breaker or Tyrant (Enthunder)',
+      phases: '2 phases (gravity device → aggressive melee and Giga-Graviton)',
+      keyAttacks: 'Attraction Field, Wave Cannon, Missile Barrage, Optical Camouflage, Rocket Scissors and Giga-Graviton.',
+      recommendedJobs: 'Black Mage or Sage (Thunder) + a Strike weapon',
       strategy: [
-        'Cray Claw is critically weak to Lightning—coat your weapon with Tyrant’s Enthunder or blast Thundaga to stun-lock its mechanical limbs.',
-        'Soul Shield the sweeping beam attacks for free stolen lasers that shred its armor.',
-        'In Phase 2, dodge away when the magnet field tugs you in so you avoid its point-blank unblockable crush.',
+        'Use Thunder or break the claws with Strike damage for a knockdown. Attack from the side; if Attraction Field pulls you, escape before Wave Cannon hits its center.',
+        'Soul Shield Missile Barrage to steal it. After the gravity device breaks, dodge Rocket Scissors and leave the Giga-Graviton field before the landing slam.',
       ],
       rewards: 'Sunken Shrine unlock, Trophy: Shared Recollections',
     },
@@ -494,10 +506,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Dive into the underwater reactor tunnels of Sunken Shrine to defeat Kraken, Fiend of Water, then immediately clear the brief Cornelia defense interlude The False Warriors.',
     steps: [
-      'Explore the glass-walled ocean corridors styled after FF7 Junon Underwater Reactor, collecting White and Black Card Keys to open security vaults (also housing Lufenian Reports 5 & 6).',
-      'Watch out for Sahagin Princes and electric traps along the flooded reactor catwalks; Lightning shreds every aquatic enemy.',
-      'Defeat Kraken to restore the Water Crystal—be extra careful of Kraken’s Phase 1 grab, which strips active buffs (including Mighty Guard and Runic Protection).',
-      'Immediately after returning to Cornelia, clear the short interlude The False Warriors against The Possessed to unlock The Ancients’ Tower AND all four Fiend refight side missions (Ebon Memories: The Tragic Cynic, The Yearner, The Truthseeker, and The Power-Hungry).',
+      'Hall of Remembrance → District of Rebels — Cross the catwalk from the entrance and use the Cube to the right at the Apex split. Take the other fork and destroy the generator by the locked door. Break the next Dark Vent to reveal the second generator. In the following room, open the blue-panel shortcut to the Cube; for the side chest, detonate the red barrels, break the exposed generator and use the door it opens.',
+      'Lower district — Follow the corridor past the Soldiers and Sea Devil. Go down one ladder for a chest behind the pillar and another to reach the generator guarded by Coeurls and Water Elementals. Destroy it and go through the opened door to the next Cube on the Path to Humility. Check the short right ladder for a chest on your way down to the dock.',
+      'White Card Key — Defeat the Sahagin Prince at Dock of the Planet’s Woes; use lightning containers against the Prince and its adds. Take the key and unlock the dock exit. Follow the ladder route to the side chests and their panel shortcut, then open the White Card door beside the previous Cube. Climb the ladder inside for Lufenian Report #5 and use the terminal back to the Apex Cube. Another White Card room in the District of Rebels holds two chests.',
+      'Black Card Key — Return to the dock exit and take the right fork through the Reactor Cistern ladders. Defeat Malboro Menace for the Black Card Key. Open its security door, descend into the pool and climb the far ladder for Lufenian Report #6. Watch the electric container in the water. Continue up to the next chest and open the return door.',
+      'Vaults and lower exit — Use the Black Card on the side door off the earlier corridor and the vault near the first Cube in Hall of Remembrance for extra chests. Back at the Cistern, take the remaining door toward Pathway to Humility: Base. The left ladder route past the Tonberry leads to a chest and a Cube shortcut; descend and follow the other corridor to the last Cube.',
+      'Kraken’s arena — Use Lightning and keep some electrical containers intact until Phase 2. Detonating one while Kraken is underwater can force him back up before Tsunami. Dodge Resentful Embrace in Phase 1 rather than letting the grab strip your buffs. After winning, use the Flying Fortress panel.',
+      'The False Warriors — Enter Cornelia from the map, leave the building and pass the Sea Devils and Sahagin Prince to the fountain. You can bypass the big enemies around it to reach the Cube across the street. Continue to The Possessed: punish the axe recoveries, avoid the dark pillar, and don’t wait for pirate adds. The clear opens Ancients’ Tower and all four Fiend refights.',
     ],
     pickups: [
       {
@@ -528,14 +543,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Kraken', 'Party Companions / The Possessed'],
     boss: {
       name: 'Kraken',
-      phases: '2 phases (Phase 2 floods the arena with Hydro Cannon barrages and tentacle bursts)',
-      keyAttacks:
-        'Buff-dispelling Phase 1 Tentacle Grab, Waterga, Ink Blind, Tidal Wave, and unblockable Charge.',
-      recommendedJobs: 'Tyrant (Enthunder) / Sage (Thunder) + Ninja (Utsusemi)',
+      phases: '2 phases (Water Laser → Dive and Tsunami)',
+      keyAttacks: 'Resentful Embrace (buff-dispelling grab), Water Laser, Inky Envy; then Nova Splash and Tsunami.',
+      recommendedJobs: 'Tyrant (Enthunder) or Sage (Thunder) + Ninja (Utsusemi)',
       strategy: [
-        'Lightning destroys Kraken—sever his tentacles with Enthunder or Thundaga to expose his head and slash Max Break.',
-        'Never stand still in front of him in Phase 1; his Tentacle Grab strips defensive buffs and deals heavy burst.',
-        'Use Ninja Utsusemi shadows or Soul Shield against Waterga and multi-tentacle slams in Phase 2, then clear The Possessed in the subsequent Cornelia interlude.',
+        'Use Lightning and target the face tentacles to lower his max Break. Soul Shield Inky Envy and return it to lower his defenses.',
+        'Stay to the side in Phase 1, dodge the red Resentful Embrace grab, and punish from the flank while he fires Water Laser.',
+        'Save an electrical container to interrupt a Phase 2 Dive in this arena. If Tsunami goes off, move away from where he emerges and punish when the water clears.',
       ],
       rewards: 'Water Crystal, 4 Fiend Ebon Memories, The Ancients’ Tower, Trophy: The Water’s Light',
     },
@@ -550,12 +564,15 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     location: "The Ancients' Tower",
     ffHomage: "FF11 — Delkfutt's Tower",
     summary:
-      'Scale the crystal-elevator floors of The Ancients’ Tower to confront the Iron Giant and automatically unlock Azure Memories: The Rebel (no orb needed!).',
+      'Find the tower keys and activate the red, blue and yellow crystals to reach the Iron Giant. Azure Memories: The Rebel is a story clear reward, not a Memento.',
     steps: [
-      'Ascend the towering marble halls inspired by FF11 Delkfutt’s Tower, clearing Elementals and Gigas guards to power each floor’s central crystal lift.',
-      'Use Void Knight or Sage to neutralize heavy elemental caster rooms around the middle tiers.',
-      'Defeat the Iron Giant in the upper chamber to unlock Vigilia Court.',
-      'Reminder: Clearing this mission automatically unlocks Azure Memories: The Rebel at Sunken Shrine—despite common rumors, it is a story unlock and NOT a hidden Purple Orb.',
+      '1F–2F — Leave the first Cube, take either branch past the Ancient Bats and Tormented Souls and climb to the Chamber of Dreams. Check the left chest, then break the purple-lit walls for the shortcut and another chest before stepping on the teleporter.',
+      '3F — Break the purple wall on the left for a chest. Pass the Elementals, Hill Gigas and magic device, then climb the stairs to the 4F Cube. The red crystal elsewhere on 3F is reached later by elevator.',
+      '4F–6F — Break the wall near the Sea Devil for a chest. In the circular barrier trap, smash the device to lower the wall. Take the first stairs for the Key of the Worthy and backtrack to the locked 4F treasure room, then continue up both flights. Clear the Hill Gigas and Malboro Menace on 6F; the trapped side room holds another chest.',
+      '5F detour — From the 6F split, break the purple wall and go down to the Chamber of Prayers rather than taking the teleporter. Clear the Sea Devils and grab Fool’s Missive XXX underneath the stairs; check the room beyond for a chest behind a breakable wall. Return upstairs and use the teleporter to 7F.',
+      '7F / red crystal — Pass the Tonberry, check the Hill Gigas chest branch, and take the side path through the purple wall to the Malboro Menace and Key of Phantoms. Grab Fool’s Missive XXV by those stairs. Back at the 7F Cube, unlock the lift door with the key, ride down to the red crystal on 3F, activate it and break the wall beside it for a chest. Ride back up.',
+      '8F–9F / yellow and blue crystals — Go upstairs and break the barrier device in the Mad Gigas trap, then use its teleporter to 9F. Activate the yellow crystal and take the Maiden’s Key from the chest. Ride down to 8F, use the Maiden’s Key on the locked door, and break the Dark Vent to reach and activate the blue crystal.',
+      'Seat of Calamity — Return to the 9F teleporter after lighting all three crystals. Use the Cube and defeat Iron Giant. Speak to [[SPOILER:the Dark Elf|Astos]] afterward; the clear opens Vigilia Court and automatically unlocks Azure Memories: The Rebel at Sunken Shrine.',
     ],
     pickups: [
       {
@@ -568,14 +585,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Iron Giant'],
     boss: {
       name: 'Iron Giant',
-      phases: '2 phases (Phase 2 ignites a massive sweeping plasma greatsword)',
-      keyAttacks:
-        'Overhead Cleave, 360-degree Grand Sword sweep, Gravity pull, and unblockable Reaper slash.',
-      recommendedJobs: 'Breaker / Dark Knight / Samurai + Sage (Thunder)',
+      phases: '2 phases (elemental sword enchantments → swordless spins and projectiles)',
+      keyAttacks: 'Savage Blade, Great Wheel, Frost/Wind/Fire Blade; then Spiral Rush, Electric Body and Thunderbolt.',
+      recommendedJobs: 'Breaker, Warrior or Samurai + Mage or Sage (Thunder)',
       strategy: [
-        'Iron Giant hits hard but telegraphs every swing—learn the slow rhythm to Soul Shield his slashes for effortless MP.',
-        'Break his armor plating with Thunder magic or heavy Strike attacks (Axes/Maces/Knuckles) to accelerate Max Break depletion.',
-        'In Phase 2, dodge through his horizontal blade sweep rather than retreating straight back into the extended tip.',
+        'Soul Shield his slower sword swings, then use Lightning or hit the arms while he drags the sword out after Savage Blade.',
+        'In Phase 2, move aside from Spiral Rush and let him finish spinning before attacking. Steal Thunderbolt and use it against his Lightning weakness.',
       ],
       rewards: 'Vigilia Court unlock, Azure Memories: The Rebel, Trophy: Malice Takes Root',
     },
@@ -592,10 +607,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Ascend the grand marble staircases of Vigilia Court using Elemancy canisters and topple the Behemoth / Ur-Dragon King.',
     steps: [
-      'Battle through the regal plaza and royal stairways modeled after FF15 Insomnia Citadel; detonate glowing Elemancy canisters to nuke crowded enemy squads.',
-      'Clear the dark rifts inside the palace galleries and open the shortcut gate back to the central foyer Cube.',
-      'Defeat Behemoth (and its transformed Phase 2, The Ur-Dragon King) in the throne court.',
-      'Clearing unlocks Terra Tortūra plus both Vigilia Court side missions (Scarlet Memories: The Fallen and Coral Memories: The Avenger).',
+      'Gateway to Betrayal and Salvation — At the Cube, check the right chest passage, then go left of the barrier and destroy the blue Pillar of Light. Use glass Elemancy canisters from outside their blast radius; the one off the next left corridor breaks open a chest room. Take the open side of the red-barrier gallery, break the red Pillar of Light and return through the newly opened wing to the elevator. The corridor beyond the elevator loops back to the entrance Cube.',
+      'Vassal’s Quarters — From the elevator Cube, loop around the glass office and turn left at the fork. Collect Lufenian Report #7 in the room with beds. Backtrack past the two Nightmares and Earth Elemental to the red pillar and side chest, then return to the lounge and pass through the opened barrier.',
+      'Palace galleries — Clear the Siren Dark Vent, climb the fallen statue and check the chests at the stairs and side hall. Go down to the blue pillar; destroy it and open the gate back to the lounge. Use the ice canister at the side door for a chest, then clear the Hill Gigas room and break all four purple pillars to reach the elevator.',
+      'Garden of the Light Thief — Grab the corner chest in the first garden and open the side gate back to the Cube from the next room. In the Hill Gigas garden, check the short side paths for a chest and Fool’s Missive XXIX. Destroy the Dark Vent in the far enclosure, open the right shortcut at the split, then take the left elevator.',
+      'Hall of the Chosen Ones — Destroy the three Dark Vents in the central gallery; prioritize the center one that spawns a Gigas. Take the left branch for a chest and blue pillar, and the other side for the red pillar. With both barriers down, climb the center stairs to the final chest and Cube. Defeat Behemoth / Ur-Dragon King, then select Terra Tortūra or the new Vigilia Court side missions on the map.',
     ],
     pickups: [
       {
@@ -615,13 +631,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     boss: {
       name: 'Behemoth',
       phases: '2 phases (Phase 1: Behemoth; Phase 2: The Ur-Dragon King)',
-      keyAttacks:
-        'Phase 1: Horn Charge, Meteor, Lighting/Fire waves; Phase 2: Breath barrages, dive slams, and unblockable Cataclysm.',
-      recommendedJobs: 'Breaker / Assassin / Void Knight + Sage',
+      keyAttacks: 'Comet, Meteor, Lightning and Rush; then Soulshot, Soulpillar and Megaflare.',
+      recommendedJobs: 'Strike weapon or Breaker + Sage or Void Knight',
       strategy: [
-        'In Phase 1, stay near Behemoth’s side and break its horns to halt Meteor casts; Soul Shield the shockwaves for stolen counters.',
-        'In Phase 2, Void Knight’s Runic or Ninja’s Utsusemi completely neutralizes The Ur-Dragon King’s multi-elemental beams.',
-        'Wait for the landing recovery after aerial slams before triggering Lightbringer and your highest-break finisher.',
+        'Work the flank and keep moving through Meteor’s successive impacts. Soul Shield Comet to steal it; don’t wait for an opening by trying to break the horns.',
+        'In Phase 2, use Strike attacks against the crystal hide. When the Ur-Dragon King rears up to charge Megaflare, hit it hard to stagger it or get out of the line of fire.',
       ],
       rewards: 'Terra Tortūra unlock, 2 Vigilia Court side missions, Trophy: Duty’s Course',
     },
@@ -640,10 +654,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Cross the fractured floating islands of Terra Tortūra, collect the 7th and final Purple Orb for Smith’s Hammer III, and battle [[SPOILER:The Dark Elf|Astos]] / Ultima Weapon Origin.',
     steps: [
-      'PURPLE ORB #7: Right from the starting Cube, enter the leftmost pink warp gate (Path of the Forlorn). Cross the upward bridge and the smaller second bridge, head right into the floor-hole and spike trap ledge, and drop down the rightmost hole with bones protruding from the rim to land beside the final Purple Orb—unlocking Indigo Memories: The Stabbed (The Ancients’ Tower, playable in postgame; awards Smith’s Hammer III for Smithy Job Affinity upgrades!).',
-      'Return to the hub and clear the remaining pink portals to shatter the seal on the central citadel.',
-      'Defeat [[SPOILER:The Dark Elf|Astos]] and the Phase 2 form, Ultima Weapon Origin, in the floating core.',
-      'Clearing unlocks Ebon Memories: The Soul Seeker (required alongside the finale to unlock the 24th side mission, Ebon Memories: The Guided) and leads into the Cornelia endgame interlude.',
+      'The Jester’s Causeway — Cross the bone bridge to the first Cube. The central seal needs all three outlying statue Dark Vents destroyed, in any order. Break the floor spikes from outside their reach and look before dropping through a hole.',
+      'Leftmost pink portal / Path of the Forlorn — Check the chest branches past the spiders and Sirens, then cross the rising bone bridge and smaller bridge. On the right of the spike-and-hole ledge, look down the bone-rimmed hole for Purple Orb #7 before dropping to it. It unlocks Indigo Memories: The Stabbed for the postgame.',
+      'Forlorn lower route — Drop again and clear the Sirens and Earth Elementals. Climb the rope and go left for Lufenian Report #8 and a chest, then return below and break the bone wall for another chest. Take the uphill path to the Cube and the end teleporter. Destroy the Vent that casts Flare and spawns a Mindflayer and Sirens. Use the return teleporter, then the next one, to return to the first Cube.',
+      'Right pink portal / Path of the Undaunted — Past the Roundworms, climb down the rope by the big hole for a chest; climb back up and take the next bridge to the chest and Cube. Lower the shortcut rope near the teleporter. Enter and destroy the Meteor Vent with the Ahriman and Roundworms, then take both return teleporters.',
+      'Far-left route / The Devoted’s Path — From the hub take the left path past the first gate, then turn right at the barrier. Before crossing between the purple pillars, take two left turns for the Roundworm/Tonberry chest and Fool’s Missive XXXVI past the fire patch on the right. Return to the pillars, cross the bridge and break the bone wall on the far slope for a chest. Use the rope to rejoin the trail and reach the Cube; lower its shortcut chain. Destroy the Holy Vent beyond the teleporter and take both return teleporters.',
+      'Central seal — After the three branch Vents are gone, cross the newly open central bridge. Break the final Dark Vent guarded by an Aeshma and bats; draw the Aeshma away from the Vent if necessary. Use the last Cube and defeat [[SPOILER:The Dark Elf|Astos]] / Ultima Weapon Origin. Continue to Cornelia for Strangers of Paradise; Ebon Memories: The Soul Seeker is playable in the postgame.',
     ],
     pickups: [
       {
@@ -665,13 +681,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       name: 'Astos',
       spoilerAlias: 'The Dark Elf',
       phases: '2 phases (Phase 1: [[SPOILER:The Dark Elf|Astos]]; Phase 2: Ultima Weapon Origin)',
-      keyAttacks:
-        'Phase 1: Flare, Darkga, Teleport beams; Phase 2: sweeping Ultima lasers, Black Hole pull, and unblockable Light of Judgment.',
-      recommendedJobs: 'Void Knight (Runic) / Sage + Breaker or Dark Knight',
+      keyAttacks: 'Phase 1: Dark Thrust, Dark Flare, Dark Matter. Phase 2: Energy Emission, Antimatter, Flare Star and Ultima Origin.',
+      recommendedJobs: 'Void Knight (Runic) or Sage + Breaker or Dark Knight',
       strategy: [
-        'In Phase 1, Void Knight’s Runic absorbs every Darkga and Flare cast, converting [[SPOILER:The Dark Elf|Astos]]’s magic spam into free Break nukes.',
-        'Close distance quickly after teleports—[[SPOILER:The Dark Elf|Astos]] has low stagger resistance once the magic shield cracks.',
-        'In Phase 2, stay close to Ultima Weapon Origin’s flank to outrun sweeping lasers and dodge immediately when Black Hole forms.',
+        'Steal Dark Thrust or Dark Flare, or absorb them with Runic. Keep up short combos to strip the dark cloak; spend your MP before Dark Matter restores it.',
+        'In Phase 2, watch the ring. When it glows purple, be ready to move off the line of Flare Star or out of the area around the boss for Ultima Origin. Punish during longer casts such as Shimmering Rain.',
       ],
       rewards: 'Ebon Memories: The Soul Seeker, Finale unlock, Trophy: Led by the Nose',
     },
@@ -684,17 +698,19 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     arcLabel: 'Act IV: Paradise & Finale',
     title: 'Warriors of Calamity',
     spoilerTitle: 'Final Main Mission (Chaos Shrine)',
-    location: 'Chaos Shrine / Dimensional Rift',
+    location: 'Chaos Shrine',
     ffHomage: 'FF1 — Chaos Shrine',
     extraModeNote:
-      'BASE POSTGAME CHAOS TIP: Clearing this mission unlocks CHAOS Difficulty, Master Points, Job Limit Releases (30 → 99), and Extra Mode (free patch). Origin of True Chaos unlocks after clearing ANY single mission on CHAOS (use Coral Memories: The Greedy for a 2-minute clear, then bump it to Lv. 200 for Cycle of Darkness!).',
+      'BASE POSTGAME CHAOS TIP: The clear unlocks CHAOS difficulty, Master Points, Job Limit Releases (30 → 99), and Extra Mode on the updated game. Coral Memories: The Greedy is a chest objective, so you can clear it on CHAOS for Origin of True Chaos and raise its mission level to at least 200 for Cycle of Darkness.',
     summary:
       'Complete the Cornelia interlude Strangers of Paradise, then return to Chaos Shrine for Warriors of Calamity (trophy Terminus of Fate still displays pre-release "A Fraught Journey") to unlock CHAOS difficulty and the postgame.',
     steps: [
-      'Complete the Cornelia interlude Strangers of Paradise (confronting [[SPOILER:Cornelia Interlude Bosses|Party Companions]]) before entering the final Chaos Shrine mission.',
-      'Push through the dimensional rift corridors of Warriors of Calamity, collecting optional Fool’s Missives along the final bridge if filling the Archive.',
-      'Defeat [[SPOILER:Final Story Boss|Darkness Manifest]] across both phases to finish the Base Campaign, unlock [[SPOILER:Postgame Expert Job|Cyclic Warrior]] (Trophy: [[SPOILER:Postgame Job Unlock|His Name Is Garland]]), and unlock CHAOS Difficulty + postgame side missions Ebon Memories: The Warrior and Ebon Memories: The Guided.',
-      'BASE POSTGAME ROADMAP: Toggle Extra Mode (permanent Chaosbringer; trophies stay enabled!) or gear up to Lv. 200+ in Coral Memories: The Greedy (Cavern of Earth) to earn Origin of True Chaos (any 1 CHAOS mission), Cycle of Darkness (Lv. 200 CHAOS), Indigo Memories: The Stabbed (Smith’s Hammer III → Crest Bearer), 3 CHAOS Limit Releases (Lv. 99 → Job Master), and all 24 Base Side Missions (Strangers’ Memories).',
+      'Cornelia / Strangers of Paradise — Cross the town through the fountain square to reach the castle. After the scene, use the Cube and retrace the streets alone; you can bypass most mobs. Resupply at the far Cube and win the mandatory fight at the end of the street. Soul Burst each target in the scripted [[SPOILER:Cornelia Interlude Bosses|Party Companions]] encounter to return to the World Map.',
+      'Temple of the Dead — Select Warriors of Calamity at Chaos Shrine. You begin alone with unlimited Break and no MP cost for abilities. Pick up Fool’s Missive XXXIX just after the entrance Cube, then XXVII at the top of the stairs before dropping down. Use the ladder to avoid the longer route through the enemy rooms.',
+      'Shrine of Bygone Light — Detour to the middle of the ground floor for Fool’s Missive XXXVIII. Return to the Temple of the Dead and take the passage toward the Pathway to Rebellion; grab XXXI at the dead end beside the exit door.',
+      'Pathway to Rebellion → Tower of Fate — Cross the fallen pillar and pick up Fool’s Missive XXVIII. Use the last Cube before the tower. Take the right-hand corridor through the double doors and collect Fool’s Missive XL by the stairs before opening the final doors.',
+      'Dimensional Crystal Matrix — Break the crystals in the next chamber until you can Soul Burst the main crystal. The event takes you into the actual final fight, and your unlimited Break/free abilities drop out for Phase 1. Defeat [[SPOILER:Final Story Boss|Darkness Manifest]], then walk into the last room when control returns to finish the story.',
+      'Base postgame — Use CHAOS Mission Select to replay routes for lore and collect Limit Releases up to Job Lv. 99. Collect The Warrior’s Report #9 before its waves, finish The Soul Seeker and The Warrior for The Guided, and clear Indigo Memories: The Stabbed for Smith’s Hammer III. Those missions are part of the 24 for Strangers’ Memories, not DLC.',
     ],
     pickups: [
       {
@@ -718,13 +734,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         id: 'sm-23',
         name: 'Ebon Memories: The Warrior (Postgame 51-Enemy Gauntlet)',
-        location: 'Unlocks at ??? after completing Warriors of Calamity',
+        location: 'Postgame map node north of Chaos Shrine — clear Warriors of Calamity',
         category: 'side-mission',
       },
       {
         id: 'sm-24',
         name: 'Ebon Memories: The Guided (Postgame 3-Boss Gauntlet)',
-        location: 'Unlocks at ??? after clearing Warriors of Calamity AND Ebon Memories: The Soul Seeker',
+        location: 'Postgame map node north of Chaos Shrine — finish Warriors of Calamity, The Soul Seeker and The Warrior',
         category: 'side-mission',
       },
       {
@@ -744,14 +760,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     boss: {
       name: 'Darkness Manifest',
       spoilerAlias: 'Final Story Boss',
-      phases: '2 phases (Phase 2 chains all four Fiend elements and massive arena slams)',
-      keyAttacks:
-        'Blaze / Tsunami / Tornado / Earthquake sweeps, Soul-Shieldable dark orbs, and unblockable Cataclysm rushes.',
-      recommendedJobs: 'Knight / Void Knight + Sage or Breaker',
+      phases: '2 phases (four Fiend elements → Darkness; story buff returns in Phase 2)',
+      keyAttacks: 'Furious Flame, Malicious Water, Odious Wind and Dread Earth; then Condemn, Ruin, Anguished Shadows and unblockable Chaos.',
+      recommendedJobs: 'Knight or Void Knight + Sage or Breaker',
       strategy: [
-        'In Phase 1, stay aggressive with Soul Shields during its sweeping claw combos—most hits have clean parry timing that fills Max MP.',
-        'In Phase 2, keep moving whenever it channels elemental Fiend attacks; Void Knight’s Runic swallows the projectiles cleanly.',
-        'Save Lightbringer for the second half of Phase 2 to shred the remaining Break Gauge safely and trigger the finale Soul Burst.',
+        'Phase 1 has normal MP costs. Read the glowing hand for the incoming element; steal the named elemental projectiles with Soul Shield and attack in short bursts after the boss commits.',
+        'Phase 2 swaps the elemental spells for dark attacks and restores the story-only unlimited Break/free abilities. Use your strongest combos in the recovery gaps. When Chaos marks the floor with cracks, get outside the blast rather than trying to guard.',
       ],
       rewards: 'CHAOS Difficulty, [[SPOILER:Postgame Expert Job|Cyclic Warrior]], Master Points, Trophy: Terminus of Fate',
     },
@@ -768,13 +782,15 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     extraModeNote:
       'EXTRA MODE WARNING: Extra Mode works for all BAHAMUT story missions, Dragon Trials, and Ebon Memories: Hope Within Despair—HOWEVER it caps drops at ★3 and Dragon Treasures earned in Extra Mode only advance Bahamut story gauges (NOT spendable in the Exchange Shop!). Run one non-Extra Mode mission or buy from non-Extra Mode Dragon Treasures to get a ★4+ accessory for Decked Out.',
     summary:
-      'Complete Light of Possibility to unlock BAHAMUT difficulty (Lv. 200–400), Staff + 3 new jobs (Pilgrim, Evoker, Summoner), Evocation/Ultima Class Trees, 15 Conversations with Bahamut, and Cornelia’s Hope.',
+      'Season Pass expansion after the base story: clear the Ancient Chaos Shrine duel, unlock Bahamut’s trials in the Dragon’s Cave, and earn the conversations that lead to the two proper boss fights.',
     steps: [
-      'Enter Light of Possibility (Ancient Chaos Shrine, CHAOS) — a scripted unloseable bout vs. [[SPOILER:DLC 1 Final Boss|Warrior of Light]] that drops Lv. 200 Armor of Light (Knight 400% invincibility in Extra Mode!) and unlocks BAHAMUT difficulty (Lv. 200–400).',
-      'Equip any Staff to unlock Pilgrim (Basic) and advance its Job Tree to unlock Evoker (Advanced); also watch A Strange Presence at Dragon’s Cave.',
-      'Enable Dragon Trials (avoid "Negate All Armor Effects" if using Knight 400%, and avoid "Max HP Reduction" if using Mighty Guard) to earn ~12,000 Dragon Treasures and view all 15 Conversations with Bahamut.',
-      'Defeat Bahamut in Trials of the Dragon King (Dragon’s Cave) to unlock the final Bahamut conversation granting Summoner (Expert) and Evocation/Ultima Class Trees (spend ~60 Rat Tails on one branch for Beyond Power), plus BAHAMUT Limit Releases (Job Lv. 99 → 150).',
-      'Defeat [[SPOILER:DLC 1 Final Boss|Warrior of Light]] in Cornelia’s Hope (watch out for buff-dispelling Radiant Slash!) and clear the 5-boss gauntlet Ebon Memories: Hope Within Despair.',
+      'Light of Possibility · Ancient Chaos Shrine (CHAOS) — Select this mission after the base finale. The opening duel with [[SPOILER:DLC 1 Final Boss|Warrior of Light]] cannot kill you; use the openings after his shield and sword attacks to end it. Keep the level 200 Armor of Light for its Knight affinity and return to the World Map.',
+      'A Strange Presence · Dragon’s Cave — Walk straight from the entrance through the large doors. There are no enemies or detours; watch the scene to open BAHAMUT difficulty, Dragon King Trials and Conversations with Bahamut. Play the available conversation from the Bahamut menu.',
+      'Dragon Treasure gate — Set the World Map to BAHAMUT, enable trials you can handle and finish missions for treasure. Don’t use Negate All Armor Effects with Knight 400% or Max HP Reduction with Mighty Guard Mastery. Play conversations as they unlock; A Singular Vision opens Trials of the Dragon King. Use a Staff for Pilgrim and take Evoker’s node on the Pilgrim tree.',
+      'Trials of the Dragon King · Dragon’s Cave (BAHAMUT) — Go straight to the large doors and fight Bahamut. In Phase 1, Soul Shield Dragon Blade or Ultima Blade and punish when he pauses to replenish the floating blades. In Phase 2, interrupt Gathering Power or Overflowing with Power before Megaflare escalates to Gigaflare and unblockable Exaflare.',
+      'Cornelia’s Hope gate — Return to Conversations with Bahamut. Play the new conversation in The God of Dragons group for Summoner. Earn more treasure if needed and view The Warriors of Chaos to unlock the finale. Use Rat Tails from BAHAMUT clears on a level 30 job’s Ultima or Evocation tree; finishing one branch earns Beyond Power.',
+      'Cornelia’s Hope · Ancient Chaos Shrine (BAHAMUT) — The cutscene leads straight into a solo rematch. When the boss leaps back, prepare to Soul Shield Radiant Slash; it strips your buffs on hit, but the stolen move removes his Divine Protection. In Phase 2, don’t attack into Shield of Light. Dodge or Soul Shield the Shining Saber counter and punish the recovery after it or a missed Shining Wave.',
+      'DLC 1 cleanup — After the clear, take Ebon Memories: Hope Within Despair at the Dragon’s Cave for the five-boss gauntlet. Cornelia’s Hope also opens the DLC 2 route if installed.',
     ],
     pickups: [
       {
@@ -838,14 +854,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     boss: {
       name: 'Bahamut & Warrior of Light',
       spoilerAlias: 'Bahamut & DLC 1 Final Boss',
-      phases: '2 phases each (Bahamut Megaflare & DLC 1 Final Boss Shield of Light)',
-      keyAttacks:
-        'Bahamut: Megaflare, Flare Breath, aerial dive; [[SPOILER:DLC 1 Final Boss|Warrior of Light]]: buff-dispelling Radiant Slash, Shield of Light parries, Rune Saber, Bitter End.',
-      recommendedJobs: 'Knight 400% (Extra Mode) or Breaker / Sage / Void Knight',
+      phases: '2 phases each in the two BAHAMUT story duels',
+      keyAttacks: 'Bahamut: Dragon Blade, Flare Breath, Megaflare → Gigaflare → Exaflare. DLC 1 finale: Radiant Slash, Shield of Light, Shining Saber and Shining Wave.',
+      recommendedJobs: 'Knight 400% (Extra Mode) or Breaker / Dragoon / Sage',
       strategy: [
-        'Against Bahamut, Soul Shield Flare Breath streams and punish his recovery right after aerial claw slams.',
-        'Against [[SPOILER:DLC 1 Final Boss|Warrior of Light]], NEVER rely blindly on Mighty Guard or Runic Protection—Radiant Slash strips active buffs; Knight 400% in Extra Mode or tight Soul Shield timing beats his shield rushes safely.',
-        'Wait for his Shield of Light guard stance to drop or shatter it with unblockable/high-break abilities before committing.',
+        'Hit Bahamut while he replenishes blades or gathers power; dodge red Overdrive and stay out of Exaflare’s line.',
+        'Soul Shield Radiant Slash to steal the dispel instead of losing Mighty Guard or Runic Protection. In the second phase, let the shield counter miss before punishing.',
       ],
       rewards: 'Summoner Job, Class Trees (Ultima/Evocation), Limit Releases to Lv. 150, DLC 2 unlock',
     },
@@ -863,19 +877,21 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     extraModeNote:
       'CRITICAL FLOOR 22+ CUTOFF: Extra Mode IS allowed on Rift Labyrinth Floors 1–21 (including Floor 21 [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]]) and Battle on the Big Bridge, BUT IS COMPLETELY DISABLED STARTING AT FLOOR 22! Build a real non-Extra Mode Fuse set (e.g., Breaker/Sage/[[SPOILER:Postgame Expert Job|Cyclic Warrior]] 600% + Dark Knight 400% + Berserker 250%) before pushing Floors 22–30+ for Deep Delver and Extradimensional Gift.',
     summary:
-      'Enter GILGAMESH difficulty (Lv. 300–500) and climb the roguelite Rift Labyrinth: Floors 1–21 (Extra Mode ON) unlock Fuse, Blue Mage, Dimension Bringer, and 600% Affinities; Floors 22–30+ (Extra Mode OFF!) test true Fuse builds.',
+      'Season Pass expansion after Cornelia’s Hope: open the Hall of the Dark Crystal, finish the 21-floor Rift story, then tackle Floors 22–30 and the Big Bridge duel.',
     steps: [
-      'Complete the brief unloseable intro Wanderer to unlock GILGAMESH difficulty (adds permanent Max HP damage) and the Hall of the Dark Crystal / Rift Labyrinth.',
-      'RIFT FLOORS 1–21 (Extra Mode ON): Clear portals for Dimension Points and defeat Gilgamesh in Null Voids every 3 floors — Floor 3 unlocks Tonberry Blacksmith (Identify Relics & Smithy Fuse); Floor 4 unlocks Monster Summoning via DORU; Floor 6 drops Excalipoor to unlock Blue Mage; Floor 9 drops Zantetsuken to unlock Dimension Bringer (use it once in a non-Extra Mode mission for The Laws of the Universe Are In Chaos!); Floor 13 unlocks 600% Job Affinities.',
-      'Defeat [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]] on Floor 21 to complete DLC 2’s story (unlocks DLC 3!) and max DORU’s dialogue to restore [[SPOILER:a restored ally|Astos]] (Trophy: I’ll Never Forget).',
-      'SMITHY FUSE RULE: Summon Blessings CANNOT be transferred onto a different base item! Keep the Relic with your desired Summon Blessing (from the 12 summons) as the Base item, then Fuse affinities, Chaos Effects, and higher same-blessing % onto it.',
-      'RIFT FLOORS 22–30+ (Extra Mode OFF!): Assemble a legitimate Fused Relic build with Monster Quest buffs, summon both Cactuar & Tonberry (Flawless Summonstones) for the Grudge Knife quest (His Name Is Cid Tonberrini), collect all 12 Summon Blessings, clear Floor 30 (Deep Delver), and clear Chaos Rift - Battle on the Big Bridge.',
+      'Wanderer (DLC 2 entry) — After Cornelia’s Hope, choose Wanderer on the World Map and defeat the Griffon. The scripted fight lets you survive without Extra Mode. Afterward, enter the Hall of the Dark Crystal on GILGAMESH difficulty. Use Rift recovery items, not regular potions, to restore damage to your maximum HP.',
+      'Floors 1–21 · portal loop — Pick rifts by the previewed objective and Dimension Points. Find Gateway or a single marked Chaos Monster if conserving resources; in Survive, kills cut time off the clock. Return to the Hall between rifts, clear DORU’s new Talk prompts, and bank points until the story Null Void opens every three floors. Losing all Dimension Points or changing floors resets Rift-only inventory and monster progress; use a Hall Cube to leave for the World Map.',
+      'Floors 3–13 · hub unlocks — Beat Gilgamesh at F3 and visit the Tonberry Blacksmith for Identify and Fuse. Start summoning with DORU at F4. After the second Gilgamesh Null Void (F6), bring Excalipoor back to the smith to unlock Blue Mage; at F9 do the same with Zantetsuken for Dimension Bringer. Set it in Battle Settings and activate it once in a mission without Extra Mode. F13 opens 600% affinities.',
+      'Floor 21 · story finale — Before entering the last story Null Void, use normal F21 rifts to prepare a build if you still need one. In the Null Void, [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]] stops to launch rockets: strike between its legs to topple it. In Phase 2, stay clear of the dark projectile from its mouth. After the win, finish DORU’s dialogue for I’ll Never Forget and return to the map for the DLC 3 entry if installed.',
+      'Floors 22–30 · no Extra Mode — Identify relics and keep the piece with the desired Summon Blessing as the base when Fusing. Shop for Ethers and Phoenix Downs, use summoned monster buffs, and pick manageable rifts before attempting the random Null Void bosses at F25 and F30. Beat the F30 Null Void and reach F31 for Deep Delver.',
+      'Rift requests — Carry an Elixir for a Magic Pot in the back-right of the Hall. If Gilgamesh visits after F21, accept and clear his portal and speak to him again for Extradimensional Gift. For the smith’s quest, summon Cactuar and Tonberry with Flawless Summonstones, feed them and clear rifts to unlock requests. Get the Grudge Knife from Cactuar, give it to Tonberry, then visit the smith after returning from the World Map.',
+      'Chaos Rift - Battle on the Big Bridge · Cornelia Bridge (GILGAMESH) — Check the World Map for this side mission as you progress through the Rift’s later floors. Enter the bridge duel directly; Extra Mode is allowed here even after F21. Paladin 400% answers Gilgamesh’s ailment-heavy hits. Let him finish a string, then strike as he recovers instead of trading through it.',
     ],
     pickups: [
       {
         id: 'job-blue-mage',
         name: 'Unlock Blue Mage (DLC 2 Expert Job)',
-        location: 'Defeat Gilgamesh in Rift Labyrinth Floor 6 Null Void (Excalipoor drop)',
+        location: 'After the Floor 6 Gilgamesh Null Void, bring Excalipoor to the Tonberry Blacksmith',
         category: 'job',
         editionOnly: 'complete-dlc',
       },
@@ -927,12 +943,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       name: 'Gilgamesh & Death Machine',
       spoilerAlias: 'Gilgamesh & DLC 2 Floor 21 Boss',
       phases: 'Gilgamesh multi-weapon duels (F3–F18 & Big Bridge) + 2-phase Floor 21 Null Void boss',
-      keyAttacks:
-        'Gilgamesh: Zantetsuken, Jump, Missile, Excalibur/Masamune flurries, status ailments on Big Bridge; [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]]: Nuclear, Hyperdrive, homing missiles, unblockable spinning charge.',
+      keyAttacks: 'Gilgamesh: multi-weapon strings and Big Bridge ailments. Floor 21: rocket volleys, charging attacks and a dark projectile in Phase 2.',
       recommendedJobs: 'Knight 400% (F1–21 Extra Mode) / Breaker Zantetsuken or Sage + Liberator 600% NPCs (F22+)',
       strategy: [
         'In Rift Floors 1–21, Knight 400% + Extra Mode lets you safely learn Gilgamesh’s Null Void patterns and [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]]’s Nuclear/missile timings.',
-        'Against [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]], Lightning spells and high-break finishers melt its chassis; dodge perpendicular to its unblockable spin.',
+        'Against [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]], strike its underside during the rocket volley for a knockdown, then get to the side before its Phase 2 ranged blast.',
         'At Floor 22+, stack Dark Knight 400% + Berserker 250% + Near Death Damage Taken reductions, feed Rift Monsters for passive stat stacks, and run Summoner/[[SPOILER:Postgame Expert Job|Cyclic Warrior]] 600% loops.',
       ],
       rewards: 'Smithy Fuse, Blue Mage, Dimension Bringer, 600% Affinities, Limit Releases to Lv. 200, DLC 3 unlock',
@@ -951,13 +966,14 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     extraModeNote:
       'EXTRA MODE RE-ENABLED! Unlike Rift Floors 22+, Extra Mode IS usable across all four DLC 3 LUFENIA story missions AND the final boss gauntlet Distant Memories: Supreme Illusions (still watch out for buff-dispelling attacks like Radiant Slash and Dark Crystal!).',
     summary:
-      'Enter LUFENIA difficulty (Extra Mode ON again!), unlock Guns + 3 new jobs (Marksman, Hunter, Gambler), Manikin Materials & Smithy Replication, 800% Job Affinities, Rift Floor 101+ (Job Lv. 300), and the True Epilogue.',
+      'Season Pass finale after the Floor 21 Rift story clear. Watch the introductory scene, then play the four LUFENIA missions in order; Floor 30 is not a story gate.',
     steps: [
-      'Equip your first Gun to unlock Marksman (Basic — max its tree for Peerless Marksman), then progress its Job Tree to unlock Hunter (Advanced) and Gambler (Expert).',
-      'Clear A Hopeful Future (Central): defeat purple-plasma Manikins (drops Manikin Materials), repel [[SPOILER:DLC 3 Antagonist|The Emperor]], destroy [[SPOILER:DLC 3 Mid-Boss|Omega]], and defeat [[SPOILER:DLC 3 Mission 1 Boss|The Transcendent]] ([[SPOILER:Rogue Lufenian|Nil]]). Rewards [[SPOILER:Postgame Legendary Armor|Garland’s Armor]] and unlocks Smithy Replication (duplicate gear with Manikin Materials for The Technology of Lufenia!).',
-      'Clear Different Future to defeat [[SPOILER:DLC 3 Secret Boss|From Hell Risen]] and unlock 800% Job Affinity Essence bonuses across all 35 jobs.',
-      'Clear Hope Advent against [[SPOILER:DLC 3 Mission 3 Boss|Light of Order]], then play Despair Advent (True Epilogue!) as [[SPOILER:DLC 1 Final Boss|Warrior of Light]] using your equipped jobs/gear to defeat [[SPOILER:Jack|Jack Garland]] and sever the 2,000-year cycle.',
-      'Finish the 4-boss gauntlet Distant Memories: Supreme Illusions (Gilgamesh → Bahamut → [[SPOILER:DLC 1 Final Boss|Warrior of Light]] → [[SPOILER:Jack|Jack Garland]]) for 100% trophies; optional Rift Labyrinth Floor 101+ Arcanium Chests drop the final Job Limit Releases up to Lv. 300.',
+      'A Hopeful Future · Edge of Space-Time (Central) — Follow the moogle into the city ruins. For each purple crystal barrier, clear its Manikin wave to unseal the exit and collect Manikin Materials. Use the Monster Bell for Gilgamesh and replenish summons at Rifts. Check drops for a Gun: Marksman leads to Hunter, then Gambler through their job trees.',
+      'A Hopeful Future · boss route — Drive off [[SPOILER:DLC 3 Antagonist|The Emperor]] and continue into the facility after he flees through a portal. Fight [[SPOILER:DLC 3 Mid-Boss|Omega]] from the flank when it lines up Wave Cannon, then stay moving through the lasers and gravity warps of [[SPOILER:DLC 3 Mission 1 Boss|The Transcendent]]. The clear grants [[SPOILER:Postgame Legendary Armor|Garland’s Armor]], opens Different Future and unlocks Smithy Replication. Replicate an inexpensive piece of starter gear for The Technology of Lufenia.',
+      'Different Future · LUFENIA arena — Select the newly unlocked mission; there is no dungeon approach. Keep pressure on [[SPOILER:DLC 3 Secret Boss|From Hell Risen]] between casts, but when the barrier goes up, give yourself room to deal with the phantoms instead of attacking into its damage reduction. Defeat the boss to unlock 800% Job Affinity and Hope Advent.',
+      'Hope Advent · LUFENIA arena — Go straight into the duel with [[SPOILER:DLC 3 Mission 3 Boss|Light of Order]]. When he leaps away, be ready to evade or Soul Shield Radiant Slash. It dispels your protection if it lands; reapply any lost buff before returning to melee. Punish after the sword combo and clear the mission to open Despair Advent.',
+      'Despair Advent · LUFENIA arena — Control [[SPOILER:DLC 1 Final Boss|Warrior of Light]] with your existing jobs and gear against [[SPOILER:the epilogue boss|Jack Garland]]. Dodge the red Dark Crystal grab even in Extra Mode; it removes defensive buffs. Punish after his heavy sword swings and clear the mission to open Distant Memories: Supreme Illusions.',
+      'DLC 3 cleanup — Select Supreme Illusions at the Hall of the Dark Crystal for Gilgamesh, Bahamut, the Hope Advent boss and the Despair Advent boss in one run. Extra Mode is available. Rift Floor 101+ Arcanium Chests can give the last Limit Releases to Job Lv. 300, but are not needed for the story or trophies.',
     ],
     pickups: [
       {

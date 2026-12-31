@@ -14,7 +14,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     orbExactGuide:
       'In Natural Distortion (Refrin Wetlands), activate the 2nd weather orb to stop the rain and walk past the dried waterfall. Take the left path into the clearing with the first Dark Vent. To the right of that Dark Vent (beside a bright rainbow crystal), drop down the ledge/rope into a linear cave, defeat the Tonberry at the back, and touch the dark-purple Memory Memento orb (ignore the ordinary loot orb in the middle).',
     rewards: 'Anima Shards, early high-level gear, counts toward Strangers’ Memories (1/24)',
-    tip: 'Once you touch a Purple Orb, the side mission unlocks permanently—you may abandon the Main Mission immediately if you are only backtracking for the orb.',
+    tip: 'From the Cube, enter the hall and clear the first eight enemies at the Dark Vent. Clear the next eight in the following room, then rest at the Cube and defeat the Elemental Core / Fused Elemental. If you are only returning for the unlock, you can leave Natural Distortion as soon as you pick up the Memento.',
   },
   {
     id: 'sm-02',
@@ -26,7 +26,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     orbExactGuide:
       'In A Familiar Place (Crystal Mirage), reach Hall of the Brave and locate the round tower with the winding staircase right before the top floor / The Conduit. Instead of climbing the stairs, circle around the right side of the tower and drop down 3 successive floating crystal platforms to reach the Purple Orb on the lowest platform.',
     rewards: 'Anima Shards, mid-game affinity gear, counts toward Strangers’ Memories (2/24)',
-    tip: 'Defeat the Griffon and knight squads on the keep courtyard with Lightning or stolen wind blasts to breeze through the clear.',
+    tip: 'Clear the wave at the tower entrance, then check the hall left of the elevator and the dining room for chests. Take the elevator, clear the second wave and its armored horse, then ride up to the Cube for the Black Knight rematch. Keep a stolen Windstorm for the phantoms.',
   },
   {
     id: 'sm-03',
@@ -38,7 +38,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     orbExactGuide:
       'In Memories of Poison (The Wicked Arbor), advance into Cave of Dying Light (before the 3rd Cube) to the room with a hole in the floor and a poison flower high on a ledge. Either snipe the flower with a ranged spell/ability (Mage/Lancer/Guns) OR drop into the hole and loop upward past the guarding Tonberry to slash it. Destroying the flower withers the ground-level vine wall near the hole—break the roots to touch the Purple Orb.',
     rewards: 'Anima Shards, marshland equipment drops, counts toward Strangers’ Memories (3/24)',
-    tip: 'Sniping the high-ledge flower with Mage’s Fire/Aeroga saves looping through the Tonberry pit.',
+    tip: 'Hunt five Flans. From the Tonberry cave, climb the rope for the first and take the uphill branch to the second. Descend to the Cube; check right for the third and take the opposite path past the Malboro to the fourth by the weather orb. Toggle the orb, clear the water enemies and drop past the chest to the fifth Flan.',
   },
   {
     id: 'sm-04',
@@ -50,7 +50,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     orbExactGuide:
       'In Memories of Fire (Mount Gulg), progress along Path of Destiny past the goblin rolling a giant boulder down the sloped ramp. Climb to the treasure chest at the top of the ramp/stairs, then drop off the gap/ledge immediately to the left of that chest to follow a hidden side ledge directly to the Purple Orb resting on a torch pillar.',
     rewards: 'Anima Shards, fire-tier loot, counts toward Strangers’ Memories (4/24)',
-    tip: 'Bring Fire spells to clear Wicked Arbor’s plant enemies and Malboro variants quickly.',
+    tip: 'Hunt three Cactuars. Take the right downhill branch from the Cube to the Crawler and Malboro room for the first. Return to the Cube and take the uphill path, then go left beyond the healing spring for the second behind a cliff. Climb the slope beyond it to find the third by a chest. Use a quick ranged hit before they flee.',
   },
   {
     id: 'sm-05',
@@ -62,7 +62,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     orbExactGuide:
       'In Memories of Earth (Cavern of Earth), start from the 3rd Cube in Aspirant’s Hallway. Instead of heading down the stairs, cross straight ahead into the doorway opposite the Cube and drop into a corridor with 3 advancing Demon Walls. Break all 3 moving trap walls, drop down into the room with a staircase, and smash the cracked breakable wall immediately to the LEFT of the stairs to claim the Purple Orb.',
     rewards: 'Anima Shards, glacier affinity gear, counts toward Strangers’ Memories (5/24)',
-    tip: 'Watch for the cracked stone texture right next to the staircase base—any heavy weapon attack shatters it.',
+    tip: 'From the Cube at the emblem wall, go back into the caves past the Fire Elementals and Grenades. At the fork, take the left passage for the key chest, then the other passage past the Ogre. Open the locked door and defeat the Malboro. Fire attacks are useful against it.',
   },
   {
     id: 'sm-06',
@@ -73,8 +73,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     purpleOrb: true,
     orbExactGuide:
       'In To Remember (Ruins of Machina), advance past the Cube right before the long cavernous bridge where a giant laser cannon fires down the road. Sprint forward using boulder rubble for cover between laser sweeps; the Purple Orb sits tucked behind the last large rock cover right next to a small gun turret before the cannon platform.',
-    rewards: 'Fastest CHAOS/BAHAMUT gear & Anima Crystal chest-run farm in the entire game! (6/24)',
-    tip: 'Mission goal is simply opening the objective Trident chest—sprint straight past enemies (Ninja Flee/Invisible) on CHAOS Lv. 200+ to unlock Origin of True Chaos and Cycle of Darkness in under 2 minutes!',
+    rewards: 'Trident objective; repeatable gear and Anima Crystal route on CHAOS',
+    tip: 'Chest sprint: no kills required. From the first three-way junction, go left; at the next fork take the stairs up on the right and check the chest behind the upper Ogre and Dark Skeletons. If it isn’t there, check the other branch chests and loot orbs, including below the moving-wall drops: the Trident can change spots. A clear at mission level 200 or above on CHAOS can earn both CHAOS clear trophies.',
   },
   {
     id: 'sm-07',
@@ -86,7 +86,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     orbExactGuide:
       'In The Suffering of Fools (Terra Tortūra), enter the leftmost pink gate from the starting Cube (Path of the Forlorn). Cross the first upward bridge and second smaller bridge, then turn right into the area with spike traps and floor holes. Drop down the RIGHTMOST hole with bones sticking out of the rim to land on a hidden platform holding the final Purple Orb. (The unlocked mission appears at The Ancients’ Tower once you finish the main story.)',
     rewards: 'Smith’s Hammer III (unlocks Job Affinity upgrades with Job Crests at the Smithy — required for Crest Bearer!)',
-    tip: 'Clear this immediately in postgame so you can spend Job Crests at the Smithy for Crest Bearer and reach 400% Job Affinity for Polymath.',
+    tip: 'Hunt five Master Tonberries. From the first Cube, drop through the hole and break the purple wall for one; the other fork leads downstairs to another. Past the barrier device, check the corner room, then break the purple wall beyond the Hill Gigas room for the fourth. From the next Cube, take the Coeurl path and break the wall to reach the last Tonberry with an Ahriman. Use the hammer and a Job Crest at the Smithy for Crest Bearer.',
   },
 
   // =========================================================================
@@ -97,18 +97,18 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     number: 8,
     name: 'Azure Memories: The Believer',
     location: 'Pravoka Seagrot',
-    unlockMethod: 'Automatic story unlock after Illusion at Journey’s End (Mission 1)',
-    rewards: 'Anima Shards, early gear, Fool’s Missive IV (orange orb inside)',
-    tip: 'Clear the targeted pirate and monster waves in the cove; also a great early mission to test newly unlocked Basic jobs.',
+    unlockMethod: 'Automatic story unlock after The Journey Begins (Mission 2)',
+    rewards: 'Anima Shards and early gear',
+    tip: 'Hunt five pirates. Before entering the caves, take the short wooden bridge toward the ship and collect Fool’s Missive IV beside the barrels. Return to the junction and take the right cave for the pirate behind the barrels, then the one on the ledge above the Coeurl den. Beyond the next Cube, kill the pirate in the first den and the two in the room with Coeurls. Only the pirates count.',
   },
   {
     id: 'sm-09',
     number: 9,
     name: 'Azure Memories: The Betrayer',
     location: 'Chaos Shrine',
-    unlockMethod: 'Automatic story unlock after The Journey Begins (Mission 2)',
-    rewards: 'Anima Shards, early Swords/Greatswords drops',
-    tip: 'Reverse-route sweep inside Chaos Shrine—use Lightbringer on Dark Vent waves to speed-clear.',
+    unlockMethod: 'After Illusion at Journey’s End (Mission 1) and the Cornelia Bridge story event',
+    rewards: 'Anima Shard and Dim Spheres on first clear',
+    tip: 'Reverse route: leave the Tower of Fate Cube through the hall with the wolves. The old key room has an optional chest. Cross the fallen tower in reverse to the next Cube, take the upper door into Shrine of Bygone Light and descend to the Griffon Queen. Clear the bats and Bombs first and sidestep the red aerial grab.',
   },
   {
     id: 'sm-10',
@@ -117,7 +117,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     location: 'The Western Keep',
     unlockMethod: 'Automatic story unlock after Audience with the Dark Elf (Mission 3)',
     rewards: 'Anima Shards, Western Keep armor drops',
-    tip: 'Focus down the archers and casters perched on upper battlements before dueling armored knights.',
+    tip: 'Target hunt: from the ballista-side Cube, detour to the Treasury and clear the bats and spiders to check the key chest. Retrace the ramparts through the stone arch with two pyres, then pass through Hall of Traitors to Betrayal’s Roost. Check the chest behind the breakable wall on the way; descend to the dining hall and fight the Ravenous Coeurl under the balconies or clear the Shadows above first.',
   },
   {
     id: 'sm-11',
@@ -125,8 +125,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Indigo Memories: The Damned',
     location: 'Refrin Wetlands',
     unlockMethod: 'Automatic story unlock after Natural Distortion (Mission 4)',
-    rewards: 'Smith’s Hammer I (unlocks Smithy Change Special Effects)',
-    tip: 'High priority early side mission—Smith’s Hammer I unlocks gear customization at the Smithy.',
+    rewards: 'Smith’s Hammer I (Smithy upgrade)',
+    tip: 'Hunt three Master Tonberries. From the boss-side Cube, climb the rope and cross both stone bridges for the first. Climb its rope and make it rain to reach the next Cube. Clear the weather there and take the lower cave for the second. Return to the Cube, drop by the weather orb, switch back to rain and follow the branch crossing through Pass of the Branded to the third by the water. Clear nearby mobs before engaging each Tonberry.',
   },
   {
     id: 'sm-12',
@@ -135,7 +135,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     location: 'Crystal Mirage',
     unlockMethod: 'Automatic story unlock after Memories of Wind (Mission 6)',
     rewards: 'Anima Shards, high-affinity caster drops',
-    tip: 'Destroy the master crystal guards quickly with Magic or stolen Instant Abilities.',
+    tip: 'Route plus refight: descend the Hall of the Brave platforms to the Cube beside the elevator and inactive teleporter. Ride the elevator, rotate and fire the linked Magic Prisms, and check the invisible branch to the Tonberry. Follow the lower stairs to the Proto Cube, then drop down the platforms and return to the pedestal. Activate the teleporter, clear the Dark Vent encounter and defeat Chimera.',
   },
   {
     id: 'sm-13',
@@ -143,8 +143,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Indigo Memories: The Trapped',
     location: 'Mount Gulg',
     unlockMethod: 'Automatic story unlock after Memories of Fire (Mission 8)',
-    rewards: 'Smith’s Hammer II (unlocks Smithy Upgrade Special Effects — required for True Potential!)',
-    tip: 'Clear promptly after Mount Gulg so you can max out a special effect 3 times for the True Potential trophy.',
+    rewards: 'Smith’s Hammer II (Smithy upgrade)',
+    tip: 'Hunt three Master Tonberries. At the first bend by the blue braziers, climb into the bat cave for the one on the stairs. Return to the main path, cross the stone arch and pass the Ogre to the second Cube. Check the ledge by the former breakable-wall passage across the bridge, then drop from the first bridge to the lower route past the Wraiths and Ogre for the last. Fight at range or catch their spells with Runic.',
   },
   {
     id: 'sm-14',
@@ -152,8 +152,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Azure Memories: The Sacrifice',
     location: 'Ruins of Machina',
     unlockMethod: 'Automatic story unlock after To Remember (Mission 11)',
-    rewards: 'Anima Shards, machine-tier gear',
-    tip: 'Pack Thundaga or Enthunder to melt every automaton wave in seconds.',
+    rewards: 'Anima Shards, gear and Assassin for Jed',
+    tip: 'Dark Vent clear. Check the chest behind spawn, take the right path up the ladders, then the left room down two ladders. Use the switch upstairs and take the elevator. At the next Cube, follow the far ladder loop to the second switch, then return to the main hall and step on its floor button. Clear the Vent’s Wind Elemental and Goblin before fighting the Cursed Griffon.',
   },
   {
     id: 'sm-15',
@@ -161,8 +161,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Ebon Memories: The Tragic Cynic',
     location: 'The Flying Fortress',
     unlockMethod: 'Automatic story unlock after The False Warriors interlude',
-    rewards: 'Anima Shards, Tiamat refight loot, Fool’s Missive XIV (orange orb)',
-    tip: 'Direct Tiamat boss rematch—bring high-break weapon skills to stop Phase 2 Macro Burst healing.',
+    rewards: 'Anima Shards, Tiamat loot and Sage for Sophia',
+    tip: 'Tiamat refight. Pick up Fool’s Missive XIV directly ahead of spawn before entering the arena. Hit the heads with Slash or Ice while they are down, and focus on depleting max Break in Phase 2 so Regenerate can’t undo your progress with HP healing.',
   },
   {
     id: 'sm-16',
@@ -170,8 +170,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Ebon Memories: The Yearner',
     location: 'Cavern of Earth',
     unlockMethod: 'Automatic story unlock after The False Warriors interlude',
-    rewards: 'Anima Shards, Lich refight loot, Fool’s Missive XXI (orange orb)',
-    tip: 'Direct Lich rematch—Fire and Holy rushdown prevents Curse from crippling your Max Break Gauge.',
+    rewards: 'Anima Shards, Lich loot and Tyrant for Ash',
+    tip: 'Lich refight. Pick up Fool’s Missive XXI directly ahead of spawn before the fight. Use Holy or Wind and keep moving through the skulls and red grabs. In Phase 2, cast from outside Putrid Ground while Lich is stationary.',
   },
   {
     id: 'sm-17',
@@ -179,8 +179,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Ebon Memories: The Truthseeker',
     location: 'Mount Gulg',
     unlockMethod: 'Automatic story unlock after The False Warriors interlude',
-    rewards: 'Anima Shards, Marilith refight loot, Fool’s Missive XVIII (orange orb)',
-    tip: 'Direct Marilith rematch—Ninja Utsusemi shadows completely blunt her rapid 6-blade blitzes.',
+    rewards: 'Anima Shards, Marilith loot and Void Knight for Neon',
+    tip: 'Marilith refight. Pick up Fool’s Missive XVIII straight ahead at entry. Dodge or guard the opening Asura waves and Soul Shield the delayed last slash. Target the tail to knock her down, then rely on evasion or Runic rather than standard guard once the swords ignite.',
   },
   {
     id: 'sm-18',
@@ -188,8 +188,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Ebon Memories: The Power-Hungry',
     location: 'Sunken Shrine',
     unlockMethod: 'Automatic story unlock after The False Warriors interlude',
-    rewards: 'Anima Shards, Kraken refight loot, Fool’s Missive XXIV (orange orb)',
-    tip: 'Direct Kraken rematch—watch out for his buff-dispelling Phase 1 grab and hammer his tentacles with Thunder.',
+    rewards: 'Anima Shards, Kraken loot and Ninja for Jed',
+    tip: 'Kraken refight. Pick up Fool’s Missive XXIV straight ahead at the start. Use Lightning on the tentacles, fight off to the side of Water Laser, and dodge the red Resentful Embrace grab before it strips your buffs.',
   },
   {
     id: 'sm-19',
@@ -197,8 +197,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Azure Memories: The Rebel',
     location: 'Sunken Shrine',
     unlockMethod: 'Automatic story unlock after Schemes of the Past (Mission 13) — NOT a Purple Orb!',
-    rewards: 'Anima Shards, Sunken Shrine affinity drops',
-    tip: 'Common misconception check: this mission is 100% story-unlocked after Mission 13 and has no hidden orb.',
+    rewards: 'Anima Shards, gear and Breaker for Sophia',
+    tip: 'Two-target hunt. Start at the lower shrine and climb the catwalks. At the ladder fork, take the side into the former Black Card fight room; clear the Earth Elementals and Piscodaemon and open the White Card Key chest. Cross the cistern by the far ladders, use the card on the route to the stone corridor and follow it to the Cube. Open the submarine room and defeat Malboro Menace and Hill Gigas; Aeroga can push them into the water.',
   },
   {
     id: 'sm-20',
@@ -206,8 +206,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Scarlet Memories: The Fallen',
     location: 'Vigilia Court',
     unlockMethod: 'Automatic story unlock after Remembering Home (Mission 14)',
-    rewards: 'Anima Shards, late-story gear',
-    tip: 'Use the palace Elemancy canisters to burst through high-HP elite guards.',
+    rewards: 'Anima Shards, late-story gear and Paladin for Neon',
+    tip: 'Two Vent gauntlets. From the Cube take the right path through the gardens. Open the return gate at the fork, then take the other branch to the Nightmare garden and the Key of the Night chest. Use the key at the starting elevator. Follow the hall past the next Cube and clear the waves to break the first Vent; use the newly opened corridor and go right for the second. Save healing for its Ahriman pair and final Master Tonberry.',
   },
   {
     id: 'sm-21',
@@ -215,35 +215,35 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Coral Memories: The Avenger',
     location: 'Vigilia Court',
     unlockMethod: 'Automatic story unlock after Remembering Home (Mission 14)',
-    rewards: 'Anima Shards, Fool’s Missive XXXII (orange orb)',
-    tip: 'Search the objective chest/target swiftly; watch out for Tonberry and Griffon ambushes.',
+    rewards: 'Ogrekiller, Anima Shards and Liberator for Ash',
+    tip: 'Chest objective. Go straight through the Flan Princess room, past the Grenades and Hill Gigas. In the long hall, take the stairs down to two Flan Princesses for Fool’s Missive XXXII. Return to the hall, cross the fallen statue and break the red pillar and adjacent blocked door. Take the lift by the Cube, loop past the blue barrier to destroy its pillar in the Mad Gigas room, then double back through the barrier to the Ogrekiller chest.',
   },
   {
     id: 'sm-22',
     number: 22,
     name: 'Ebon Memories: The Soul Seeker',
     location: 'Terra Tortūra',
-    unlockMethod: 'Automatic story unlock after The Suffering of Fools (Mission 15)',
-    rewards: 'Required prerequisite (alongside Warriors of Calamity) to unlock Ebon Memories: The Guided!',
-    tip: '3-boss gauntlet: Dragon Zombie → Cray Claw → Iron Giant. Bring Fire/Holy for Boss 1 and Thunder for Bosses 2–3.',
+    unlockMethod: 'Clear The Suffering of Fools; playable after the story finale',
+    rewards: 'Anima Crystals, Anima Shards and progress toward unlocking The Guided',
+    tip: 'Boss gauntlet. Collect Fool’s Missive XXXVII directly ahead of spawn. Fight Dragon Zombie → Cray Claw → Iron Giant, with no Cube between fights. Bring Holy for the first fight and Lightning for the machines. Use Soul Shield to recover MP and conserve potions for later rounds.',
   },
   {
     id: 'sm-23',
     number: 23,
     name: 'Ebon Memories: The Warrior',
-    location: '??? (Endgame Arena)',
+    location: 'Postgame map node north of Chaos Shrine',
     unlockMethod: 'Postgame unlock after clearing Warriors of Calamity (Mission 16)',
-    rewards: 'Anima Crystals, Lufenian Report 9 (orange orb), counts toward Strangers’ Memories (23/24)',
-    tip: '51-enemy survival gauntlet—equip Blood Weapon or Paladin Holy Fang for sustain, or clear casually on Story/Extra Mode.',
+    rewards: 'Anima Crystals, Anima Shards and arena loot',
+    tip: '51-enemy survival gauntlet. Collect Lufenian Report #9 directly ahead of spawn before starting the waves. Their major targets are Malboro Menace → Cursed Griffon → Aeshma → Neutron Bomb → Mad Gigas. As adds appear, clear them for Soul Burst MP rather than letting them build up. Watch Aeshma’s Doom and the Neutron Bomb’s Flare.',
   },
   {
     id: 'sm-24',
     number: 24,
     name: 'Ebon Memories: The Guided',
-    location: '??? (Endgame Arena)',
-    unlockMethod: 'Postgame unlock after clearing BOTH Warriors of Calamity AND Ebon Memories: The Soul Seeker',
-    rewards: 'High-tier Anima Crystals, completes the 24-mission Strangers’ Memories trophy!',
-    tip: '3-boss gauntlet: [[SPOILER:Chaos Shrine Boss|Chaos Advent]] → [[SPOILER:The Dark Elf|Astos]] → [[SPOILER:Final Story Boss|Darkness Manifest]]. Void Knight Runic handles all three cleanly.',
+    location: 'Postgame map node north of Chaos Shrine',
+    unlockMethod: 'After the finale, clear Ebon Memories: The Soul Seeker and Ebon Memories: The Warrior',
+    rewards: 'Anima Crystals and credit toward the 24-mission Strangers’ Memories trophy',
+    tip: 'Use the starting Cube, then fight [[SPOILER:Chaos Shrine Boss|Chaos Advent]] → [[SPOILER:The Dark Elf|Astos]] → [[SPOILER:Final Story Boss|Darkness Manifest]] in one run. Save Blaze to break Ice Sword in round one. Save healing for the last fight; its second phase does not give you the story’s unlimited Break and free abilities.',
   },
 ];
 
@@ -255,7 +255,7 @@ export const DLC_GAUNTLETS: DlcGauntletEntry[] = [
     location: "Dragon's Cave",
     bosses: '5 consecutive bosses: Tiamat → Marilith → Lich → Kraken → [[SPOILER:Final Story Boss|Darkness Manifest]]',
     extraModeAllowed: 'YES (unlocks Hope and Despair trophy; watch Kraken’s buff-dispelling grab)',
-    tip: 'Equip Knight 400% (Armor of Light) in Extra Mode for stress-free invincibility, or bring Sage/Breaker to burn down Tiamat’s Break Gauge before Macro Burst.',
+    tip: 'Unlocks after Cornelia’s Hope. Equip Knight 400% in Extra Mode, or bring Sage/Breaker and focus on Tiamat’s max Break through Regenerate. Dodge Kraken’s Resentful Embrace to keep your buffs; this gauntlet arena has no water for Kraken to dive into.',
   },
   {
     id: 'dg-dlc2',

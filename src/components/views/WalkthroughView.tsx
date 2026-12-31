@@ -206,6 +206,9 @@ export function WalkthroughView({
                       STOP {stop.order} · {stop.arcLabel}
                     </span>
                     <span className="rounded-md bg-[var(--surface-elevated)] px-2 py-0.5 text-[11px] text-[var(--ink-secondary)]">
+                      {stop.editionOnly ? 'Season Pass' : 'Base Game'}
+                    </span>
+                    <span className="rounded-md bg-[var(--surface-elevated)] px-2 py-0.5 text-[11px] text-[var(--ink-secondary)]">
                       {stop.location}
                     </span>
                     <span className="sop-badge-lufenia rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold">
@@ -240,7 +243,10 @@ export function WalkthroughView({
                 <SpoilerText text={stop.summary} spoilerSafe={spoilerSafe} />
               </p>
 
-              <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm text-[var(--ink-primary)]">
+              <h3 className="mt-4 font-display text-sm font-bold text-[var(--ink-primary)]">
+                {stop.editionOnly ? 'Mission-by-mission route' : 'Room-by-room route'}
+              </h3>
+              <ol className="mt-2 list-decimal space-y-2 pl-5 text-sm text-[var(--ink-primary)]">
                 {stop.steps.map((step, i) => (
                   <li key={i} className="leading-relaxed">
                     <SpoilerText text={step} spoilerSafe={spoilerSafe} />

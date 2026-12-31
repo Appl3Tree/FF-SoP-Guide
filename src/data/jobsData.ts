@@ -386,7 +386,7 @@ export const JOBS: JobEntry[] = [
     name: 'Blue Mage',
     tier: 'Expert',
     pack: 'DLC 2',
-    prerequisite: 'Defeat Gilgamesh in Rift Labyrinth Floor 6 Null Void (drops Excalipoor)',
+    prerequisite: 'Clear the Floor 6 Gilgamesh Null Void and take Excalipoor back to the Tonberry Blacksmith',
     weapons: 'Sword (+Shield), Katana, Axe, Daggers, Lance, Staff, Guns (DLC 3)',
     jobAction: 'Blue Magic (MP-powered Instant Abilities)',
     commandAbility: 'Azure Lore',
