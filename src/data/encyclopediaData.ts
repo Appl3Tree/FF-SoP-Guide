@@ -73,7 +73,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknesses: 'Fire; breakable tentacle arms reduce max Break',
     keyAttacks: 'Ensnare, Bite, Sticky Goo, Innate Regeneration; then Tongue Tied, Roll, Regenerate and Really Bad Breath.',
     tactics:
-      'Use Fire and break the arms during the opening after Bite or the last underground Ensnare strike. Sticky Goo buffs its defenses and Innate Regeneration heals. Phase 2 starts armless with tongue attacks and Roll; dodge Tongue Tied and be ready to break the arms again after they regrow. Stealable with Soul Shield: Disperse or Saliva (disputed across guides — not confirmed).',
+      'Use Fire and break the arms during the opening after Bite or the last underground Ensnare strike. Sticky Goo buffs its defenses and Innate Regeneration heals. Phase 2 starts armless with tongue attacks and Roll; dodge Tongue Tied and be ready to break the arms again after they regrow. Soul Shield its purple Saliva attack to steal it as an Instant Ability.',
   },
   {
     id: 'boss-marilith',
