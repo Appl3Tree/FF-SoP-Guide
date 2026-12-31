@@ -10,7 +10,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     spoilerAlias: 'Chaos Shrine Boss',
     category: 'Main Story Boss',
     mission: "Illusion at Journey's End (Mission 1 — Chaos Shrine)",
-    weaknesses: 'Holy; Water douses Firebringer and Fire melts Ice Sword',
+    weaknesses: 'Holy (reported; not confirmed across all guides). Water douses Firebringer and Fire melts Ice Sword.',
     keyAttacks: 'Blaze, Firebringer, Inferno, Ice Sword, Stinger II, Blizzaga, and unblockable Fiery Hold.',
     tactics:
       'Soul Shield Blaze and save the Instant Ability for Phase 2. When Ice Sword forms, return Blaze to melt the blade and punish the opening. Dodge Fiery Hold to the side.',
@@ -73,7 +73,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknesses: 'Fire; breakable tentacle arms reduce max Break',
     keyAttacks: 'Ensnare, Bite, Sticky Goo, Innate Regeneration; then Tongue Tied, Roll, Regenerate and Really Bad Breath.',
     tactics:
-      'Use Fire and break the arms during the opening after Bite or the last underground Ensnare strike. Sticky Goo buffs its defenses and Innate Regeneration heals. Phase 2 starts armless with tongue attacks and Roll; dodge Tongue Tied and be ready to break the arms again after they regrow.',
+      'Use Fire and break the arms during the opening after Bite or the last underground Ensnare strike. Sticky Goo buffs its defenses and Innate Regeneration heals. Phase 2 starts armless with tongue attacks and Roll; dodge Tongue Tied and be ready to break the arms again after they regrow. Stealable with Soul Shield: Disperse or Saliva (disputed across guides — not confirmed).',
   },
   {
     id: 'boss-marilith',
@@ -311,6 +311,7 @@ export const ARCHIVE_COLLECTIONS: ArchiveCollectionSummary[] = [
       'Missive IV is on the short ship bridge in The Believer; XXXII is down the stairs with two Flan Princesses in The Avenger.',
       'Missives XIV, XVIII, XXI and XXIV are directly ahead at the starts of the Wind, Fire, Earth and Water Ebon Memories refights. XXXVII is at the start of The Soul Seeker.',
       'Warriors of Calamity: XXXIX is past the first Cube, XXVII and XXXI are in the Temple of the Dead, XXXVIII is in the Shrine of Bygone Light, XXVIII is on the fallen pillar, and XL is at the Tower of Fate stairs.',
+      'One Spirit’s Missive III: In A Hopeful Future at the Edge of Space-Time on Lufenia difficulty, look behind the wall to the right of the second save point (Cube). This location is reported, not confirmed. The other 7 DLC 3 missives do not have confirmed room locations.',
     ],
   },
   {

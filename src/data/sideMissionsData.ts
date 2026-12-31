@@ -264,7 +264,7 @@ export const DLC_GAUNTLETS: DlcGauntletEntry[] = [
     location: 'Cornelia Bridge',
     bosses: 'Gilgamesh (empowered debuff-heavy duel)',
     extraModeAllowed: 'YES (unlocks Battle on the Big Bridge trophy)',
-    tip: 'Stack Paladin 400% (status ailment immunity) alongside Knight 400% or Mighty Guard so Gilgamesh’s heavy ailment slashes cannot shut down your offense.',
+    tip: 'Check the main mission list around Rift Floors 21–22 (reported from Floor 20; exact unlock not confirmed). Stack Paladin 400% (status ailment immunity) alongside Knight 400% or Mighty Guard so Gilgamesh’s heavy ailment slashes cannot shut down your offense.',
   },
   {
     id: 'dg-dlc3',

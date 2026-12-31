@@ -45,7 +45,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       keyAttacks: 'Blaze, Firebringer, Inferno, Ice Sword, Stinger II, Blizzaga, and unblockable Fiery Hold.',
       recommendedJobs: 'Swordsman or Duelist + Mage (Water and Fire)',
       strategy: [
-        'Soul Shield single sword swings to build MP (swap Jobs if your Break Gauge gets low) and cast Mage’s Water to douse Firebringer; Holy spells also deal weakness damage on later replays.',
+        'Soul Shield single sword swings to build MP (swap Jobs if your Break Gauge gets low) and cast Mage’s Water to douse Firebringer. Try Holy on later replays (reported weakness; not confirmed across all guides).',
         'Soul Shield Blaze fireballs and bank the Blaze Instant Ability. When Phase 2’s Ice Sword forms, throw Blaze back to melt the blade and punish the opening; Mage’s Fire also works.',
         'Dodge sideways when Fiery Hold flashes red. If Ice Sword is still up, be ready to evade the extra ice wave after Stinger II and back away from Blizzaga.',
       ],
@@ -314,6 +314,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       strategy: [
         'Use Fire magic or a Fire weapon. Break the large tentacle arms to shorten its reach, reduce max Break and create an opening. Sticky Goo applies Protect and Shell; Innate Regeneration heals it and can restore the arms.',
         'Ensnare grabs from below repeatedly. Keep dodging through the full string of underground strikes before closing on an arm; the sidestep after Bite is another good punish.',
+        'Stealable with Soul Shield: Disperse or Saliva (disputed across guides — not confirmed).',
         'Phase 2 opens without the large arms. Dodge the red Tongue Tied grab and move clear of Roll. Once it regrows the arms, watch for the ceiling hang, ailment breath and downward slam; keep targeting the arms for openings.',
       ],
       rewards: 'Mount Gulg unlock, Trophy: Vague Remembrances',
@@ -889,7 +890,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Floor 21 · story finale — Before stepping into the Floor 21 Null Void, you can farm normal Floor 21 portals if you still want materials. Inside the Null Void, strike between [[SPOILER:DLC 2 Floor 21 Boss|Death Machine]]’s legs while it plants itself to fire rockets for a guaranteed knockdown, and sidestep the dark mouth beam in Phase 2. Exhaust DORU’s Talk scenes afterward for I’ll Never Forget and to unlock DLC 3 (Different Future) on the World Map.',
       'Floors 22–30 · non-Extra Mode climb — Extra Mode turns off permanently at Floor 22, so Fuse a sturdy Relic loadout (such as Dark Knight 400% + Berserker 250% with Breaker, Sage, or [[SPOILER:Postgame Expert Job|Cyclic Warrior]] 600%, plus Liberator 600% on both AI allies), stock Ethers and Hi-Ethers from the Hall shop, and keep Rift monster affinities active. Clear the Null Void boss rush on Floor 25 and Floor 30 to reach Floor 31 for Deep Delver, and identify Relics across all 12 summons for The Blessings of the Summoned.',
       'Rift side requests — Carry an Elixir so you can hand it to a Magic Pot when one spawns in the back-right corner of the Hall. On Floor 22+, talk to Gilgamesh whenever he visits the Hall, clear his purple portal, and speak to him again for Extradimensional Gift. For His Name Is Cid Tonberrini, summon both Cactuar and Tonberry from Flawless Summonstones, feed and raise their affinity until Cactuar hands over the Grudge Knife, pass it to Tonberry, exit to the World Map via the Cube, and re-enter to speak with the Tonberry Blacksmith.',
-      'Chaos Rift - Battle on the Big Bridge · Cornelia Bridge (GILGAMESH) — Appears on the World Map as you climb past Floor 21, and Extra Mode IS allowed here. Stack Paladin 400% (status ailment immunity) so Gilgamesh’s debuff-heavy slashes cannot cripple you, and punish his recovery after Jump or Zantetsuken.',
+      'Chaos Rift - Battle on the Big Bridge · Cornelia Bridge (GILGAMESH) — Check the main mission list on the World Map around Rift Floors 21–22 (some players report seeing it from Floor 20; exact unlock not confirmed). Extra Mode is allowed here. Stack Paladin 400% for ailment immunity and punish Gilgamesh’s recovery after Jump or Zantetsuken.',
     ],
     pickups: [
       {
@@ -902,7 +903,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         id: 'dg-dlc2',
         name: 'Gauntlet: Chaos Rift - Battle on the Big Bridge',
-        location: 'Cornelia Bridge — debuff-heavy Gilgamesh duel (Extra Mode allowed)',
+        location: 'Cornelia Bridge — check the main mission list around Rift Floors 21–22 (reported as early as Floor 20)',
         category: 'dlc-milestone',
         editionOnly: 'complete-dlc',
       },
@@ -973,6 +974,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Third and final Season Pass expansion after clearing Rift Floor 21 (Floor 30 is not required to start): switch to LUFENIA difficulty on the World Map and clear the four finale missions in order.',
     steps: [
       'A Hopeful Future · LUFENIA, Guns & Manikins intro — Finishing the Floor 21 Rift story unlocks LUFENIA difficulty on the World Map (fixed Lv. 500 endgame tier with reworked boss movesets and Job Limit Releases up to Lv. 250 in the Exchange Shop and Rift Floors 1–100) and opens A Hopeful Future in Central. Follow the moogle into the city ruins, defeat the purple-plasma Manikin waves sealing each crystal barrier to gather Manikin Materials, ring the Monster Bell to call Gilgamesh for backup, and equip any dropped Gun to unlock Marksman (whose Job Tree leads to Hunter and then Gambler).',
+      'Optional — One Spirit’s Missive III: In A Hopeful Future at the Edge of Space-Time on Lufenia difficulty, look behind the wall to the right of the second save point (Cube). The location is reported, not confirmed; the other 7 DLC 3 missives have no confirmed room locations.',
       'A Hopeful Future · boss chain & Smithy Replication — Force [[SPOILER:DLC 3 Antagonist|The Emperor]] to retreat through his portal and push deeper into the facility. Flank [[SPOILER:DLC 3 Mid-Boss|Omega]] whenever it charges Wave Cannon, then keep moving through [[SPOILER:DLC 3 Mission 1 Boss|The Transcendent]]’s laser grids and gravity pulls. Clearing the mission awards [[SPOILER:Postgame Legendary Armor|Garland’s Armor]], opens Different Future, and unlocks Smithy Replication—which spends Manikin Materials to create an exact 1:1 duplicate of any weapon or armor piece (including its Chaos Effects and Summon Blessing) for allies or second builds; duplicate a cheap low-level item right away for The Technology of Lufenia.',
       'Different Future · 800% Job Affinity unlock — Select Different Future for a direct arena battle against [[SPOILER:DLC 3 Secret Boss|From Hell Risen]]. Stay aggressive between casts so Flare mines and Starfall do not flood the floor, and clear or kite the phantoms whenever his defensive barrier goes up. Winning unlocks Hope Advent and the final 800% Job Affinity tier ([Job]’s Essence), which scales base stats continuously as you stack affinity even past 800%.',
       'Hope Advent · LUFENIA arena — Enter the direct duel against [[SPOILER:DLC 3 Mission 3 Boss|Light of Order]]. Whenever he leaps back, dodge or Soul Shield Radiant Slash so it does not strip your defensive buffs, then punish the recovery after his plunging sword combo to unlock Despair Advent.',
