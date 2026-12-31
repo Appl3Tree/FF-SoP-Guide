@@ -337,7 +337,7 @@ export function WalkthroughView({
               {stop.inlineEnemies.length > 0 && (
                 <div className="mt-4">
                   <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Inline Boss Dossiers (Click to Inspect Weaknesses &amp; Soul Shield Tactics)
+                    Inline Boss Guides (Click to Inspect Weaknesses &amp; Soul Shield Tactics)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {stop.inlineEnemies.map((enemyName) => {

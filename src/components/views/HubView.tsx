@@ -225,7 +225,7 @@ export function HubView({
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-chaos)]">
-              Act &amp; DLC Telemetry (Zero Permanent Missables — Full Mission Select)
+              Act &amp; DLC Progress (Zero Permanent Missables — Full Mission Select)
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               Acts I–IV, CHAOS Mode{editionMode === 'complete-dlc' ? ' & 3 Season Pass DLCs' : ''}
