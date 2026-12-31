@@ -1,0 +1,308 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   STRANGER OF PARADISE: FINAL FANTASY ORIGIN — CHAOS SHRINE CODEX THEME
+   Dark: Chaos Obsidian, Soul-Burst Crimson & Lufenian Fractured Violet
+   Light: Cornelian Stone Daylight, Forged Crimson & Royal Violet
+   All foreground/background pairs engineered >= 5.3:1 WCAG AA.
+   ============================================================================ */
+
+:root {
+  --surface-canvas: #f6f4f8;
+  --surface-card: #ffffff;
+  --surface-elevated: #ece8f2;
+  --surface-topbar: rgba(246, 244, 248, 0.94);
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(159, 18, 57, 0.11), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(91, 33, 182, 0.11), transparent 52%),
+    #ffffff;
+
+  --ink-primary: #14101c;
+  --ink-secondary: #393148;
+  --ink-muted: #584f68;
+
+  --border-subtle: #d4cde0;
+  --border-strong: #b0a4c4;
+
+  --accent-chaos: #9f1239;
+  --accent-chaos-soft: rgba(159, 18, 57, 0.1);
+  --accent-chaos-border: rgba(159, 18, 57, 0.36);
+
+  --accent-lufenia: #5b21b6;
+  --accent-lufenia-soft: rgba(91, 33, 182, 0.1);
+  --accent-lufenia-border: rgba(91, 33, 182, 0.35);
+
+  --accent-amber: #784d00;
+  --accent-amber-soft: rgba(120, 77, 0, 0.11);
+  --accent-amber-border: rgba(120, 77, 0, 0.36);
+
+  --accent-emerald: #065f46;
+  --accent-emerald-soft: rgba(6, 95, 70, 0.1);
+  --accent-emerald-border: rgba(6, 95, 70, 0.35);
+
+  --btn-primary-bg: linear-gradient(135deg, #9f1239, #881337);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #9f1239, #881337);
+  --tab-active-text: #ffffff;
+
+  --svg-node-fill: #ffffff;
+  --svg-node-stroke: #b0a4c4;
+  --svg-label: #14101c;
+  --svg-sub: #393148;
+  --svg-title: #9f1239;
+}
+
+.dark {
+  --surface-canvas: #0d0911;
+  --surface-card: #16101d;
+  --surface-elevated: #20182a;
+  --surface-topbar: rgba(13, 9, 17, 0.94);
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(244, 63, 94, 0.16), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(167, 139, 250, 0.15), transparent 52%),
+    #16101d;
+
+  --ink-primary: #f5f3f7;
+  --ink-secondary: #d4cde0;
+  --ink-muted: #a196b3;
+
+  --border-subtle: #312540;
+  --border-strong: #4a395f;
+
+  --accent-chaos: #fb7185;
+  --accent-chaos-soft: rgba(251, 113, 133, 0.14);
+  --accent-chaos-border: rgba(251, 113, 133, 0.4);
+
+  --accent-lufenia: #c4b5fd;
+  --accent-lufenia-soft: rgba(196, 181, 253, 0.14);
+  --accent-lufenia-border: rgba(196, 181, 253, 0.38);
+
+  --accent-amber: #fbbf24;
+  --accent-amber-soft: rgba(251, 191, 36, 0.14);
+  --accent-amber-border: rgba(251, 191, 36, 0.38);
+
+  --accent-emerald: #34d399;
+  --accent-emerald-soft: rgba(52, 211, 153, 0.14);
+  --accent-emerald-border: rgba(52, 211, 153, 0.36);
+
+  --btn-primary-bg: linear-gradient(135deg, #be123c, #9f1239);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #be123c, #9f1239);
+  --tab-active-text: #ffffff;
+
+  --svg-node-fill: #20182a;
+  --svg-node-stroke: #4a395f;
+  --svg-label: #f5f3f7;
+  --svg-sub: #d4cde0;
+  --svg-title: #fbbf24;
+}
+
+@layer base {
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--accent-amber);
+    outline-offset: 2px;
+  }
+}
+
+.sop-topbar {
+  background-color: var(--surface-topbar);
+}
+
+.sop-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.sop-hero {
+  background: var(--surface-hero);
+  border: 1px solid var(--border-strong);
+}
+
+.sop-icon-badge {
+  background: var(--accent-chaos-soft);
+  border: 1px solid var(--accent-chaos-border);
+  color: var(--accent-chaos);
+}
+
+.sop-skip-link {
+  background: #9f1239;
+  color: #ffffff;
+}
+
+.sop-input {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+}
+.sop-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--accent-chaos-border);
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-secondary {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+}
+.btn-secondary:hover {
+  border-color: var(--accent-amber);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-secondary);
+  border: 1px solid transparent;
+}
+.btn-ghost:hover {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+}
+
+.tab-pill-active {
+  background: var(--tab-active-bg);
+  color: var(--tab-active-text);
+  border: 1px solid var(--accent-chaos-border);
+}
+
+.sop-badge-chaos {
+  background-color: var(--accent-chaos-soft);
+  border: 1px solid var(--accent-chaos-border);
+  color: var(--accent-chaos);
+}
+
+.sop-badge-lufenia {
+  background-color: var(--accent-lufenia-soft);
+  border: 1px solid var(--accent-lufenia-border);
+  color: var(--accent-lufenia);
+}
+
+.sop-badge-amber {
+  background-color: var(--accent-amber-soft);
+  border: 1px solid var(--accent-amber-border);
+  color: var(--accent-amber);
+}
+
+.sop-badge-emerald {
+  background-color: var(--accent-emerald-soft);
+  border: 1px solid var(--accent-emerald-border);
+  color: var(--accent-emerald);
+}
+
+.sop-callout-chaos {
+  background-color: var(--accent-chaos-soft);
+  border: 1px solid var(--accent-chaos-border);
+}
+
+.sop-callout-lufenia {
+  background-color: var(--accent-lufenia-soft);
+  border: 1px solid var(--accent-lufenia-border);
+}
+
+.sop-callout-amber {
+  background-color: var(--accent-amber-soft);
+  border: 1px solid var(--accent-amber-border);
+}
+
+.sop-callout-emerald {
+  background-color: var(--accent-emerald-soft);
+  border: 1px solid var(--accent-emerald-border);
+}
+
+.sop-btn-danger-soft {
+  background-color: var(--accent-chaos-soft);
+  border: 1px solid var(--accent-chaos-border);
+  color: var(--accent-chaos);
+}
+
+.sop-btn-danger-solid {
+  background-color: #9f1239;
+  color: #ffffff;
+  border: 1px solid #be123c;
+}
+
+.modal-backdrop {
+  background-color: rgba(8, 5, 12, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.spoiler-chip {
+  background-color: var(--accent-amber-soft);
+  border: 1px dashed var(--accent-amber-border);
+  color: var(--accent-amber);
+}
+.spoiler-chip:hover {
+  background-color: var(--accent-lufenia-soft);
+  border-color: var(--accent-lufenia-border);
+  color: var(--accent-lufenia);
+}
+
+.spoiler-revealed {
+  background-color: var(--accent-lufenia-soft);
+  color: var(--ink-primary);
+}
+
+.sop-progress {
+  appearance: none;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-color: var(--surface-elevated);
+}
+.sop-progress::-webkit-progress-bar {
+  background-color: var(--surface-elevated);
+  border-radius: 9999px;
+}
+.sop-progress::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--accent-chaos), var(--accent-lufenia));
+  border-radius: 9999px;
+}
+.sop-progress::-moz-progress-bar {
+  background: linear-gradient(90deg, var(--accent-chaos), var(--accent-lufenia));
+  border-radius: 9999px;
+}
+
+.svg-node-bg {
+  fill: var(--svg-node-fill);
+  stroke: var(--svg-node-stroke);
+}
+.svg-label {
+  fill: var(--svg-label);
+}
+.svg-sub {
+  fill: var(--svg-sub);
+}
+.svg-title {
+  fill: var(--svg-title);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+}
+.svg-chaos-stroke {
+  stroke: var(--accent-chaos);
+}
+.svg-lufenia-stroke {
+  stroke: var(--accent-lufenia);
+}
+.svg-interactive-node:hover .svg-node-bg {
+  stroke: var(--accent-amber);
+  stroke-width: 2;
+}
