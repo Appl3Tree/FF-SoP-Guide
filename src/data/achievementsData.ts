@@ -200,7 +200,7 @@ export const TROPHY_MILESTONES: TrophyMilestoneEntry[] = [
     grade: 'Bronze',
     requirement: 'Equip a ★4 or better accessory in the Accessory slot.',
     extraModeTip:
-      'CRITICAL EXTRA MODE CAVEAT: Extra Mode caps drops at ★3 and makes Dragon Treasures non-spendable! Farm a quick non-Extra Mode BAHAMUT mission (or spend non-Extra Mode Dragon Treasures in the Exchange Shop) for a ★4+ accessory.',
+      'EXTRA MODE NOTE: Later patches (Ver 1.23 / Ver 1.30) relaxed Extra Mode’s launch-era ★3 drop cap and Dragon Treasure limits, though older guides still note them. If a ★4+ accessory does not drop in Extra Mode, clear one quick non-Extra Mode BAHAMUT mission or buy one with Dragon Treasures in the Exchange Shop.',
     editionOnly: 'complete-dlc',
   },
   {

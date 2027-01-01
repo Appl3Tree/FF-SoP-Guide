@@ -83,7 +83,8 @@ export function CodexView({
     return ARCHIVE_COLLECTIONS.filter(
       (a) =>
         a.title.toLowerCase().includes(q) ||
-        resolveSpoilerString(a.details, spoilerSafe).toLowerCase().includes(q),
+        resolveSpoilerString(a.details, spoilerSafe).toLowerCase().includes(q) ||
+        resolveSpoilerString(a.notableLocations.join(' '), spoilerSafe).toLowerCase().includes(q),
     );
   }, [query, spoilerSafe]);
 

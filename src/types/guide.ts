@@ -100,11 +100,15 @@ export interface SideMissionEntry {
   number: number;
   name: string;
   location: string;
+  missionLevel?: string;
+  objective?: string;
   unlockMethod: string;
   purpleOrb?: boolean;
   orbExactGuide?: string;
+  lorePickup?: string;
   rewards: string;
   tip: string;
+  routeSteps?: string[];
 }
 
 export interface DlcGauntletEntry {
@@ -112,9 +116,11 @@ export interface DlcGauntletEntry {
   pack: 'DLC 1' | 'DLC 2' | 'DLC 3';
   name: string;
   location: string;
+  unlockGate?: string;
   bosses: string;
   extraModeAllowed: string;
   tip: string;
+  phasePlan?: string[];
 }
 
 export interface JobEntry {

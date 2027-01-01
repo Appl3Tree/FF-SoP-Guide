@@ -205,7 +205,7 @@ export const FUSE_AND_BLESSING_RULES: FuseAndBlessingRule[] = [
     pack: 'Base Patch',
     title: 'Extra Mode Limits & Cutoff Rules',
     detail:
-      'Extra Mode does NOT disable trophies on CHAOS/BAHAMUT/GILGAMESH/LUFENIA, but caps drops at ★3 (blocking Decked Out drops), turns Dragon Treasures non-spendable, disables itself permanently at Rift Labyrinth Floor 22+ (blocking Deep Delver & Extradimensional Gift), and locks Chaosbringer on (blocking manual Dimension Bringer).',
+      'Extra Mode does NOT disable trophies on CHAOS/BAHAMUT/GILGAMESH/LUFENIA. Later patches (Ver 1.23 / Ver 1.30) relaxed its launch-era ★3 drop cap and Dragon Treasure restrictions (though non-Extra Mode runs or the Exchange Shop remain the safest fallback for Decked Out), while it still disables itself permanently at Rift Labyrinth Floor 22+ (blocking Deep Delver & Extradimensional Gift) and locks Chaosbringer on (blocking manual Dimension Bringer).',
   },
   {
     id: 'rule-smithy-fuse',

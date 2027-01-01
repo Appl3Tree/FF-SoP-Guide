@@ -28,7 +28,7 @@ export interface SearchOptions {
 // Prevents stop-word collisions (e.g. "Warriors" + "of" + "Lightbringer") from returning false hits
 // when querying redacted multi-word spoiler names under spoilerSafe=true.
 const REDACTED_SPOILER_QUERY_RE =
-  /\b(?:jack\s+garland|garland|warrior\s+of\s+light|darkness\s+manifest|the\s+transcendent|transcendent|from\s+hell\s+risen|death\s+machine|cyclic\s+warrior|light\s+of\s+order|emperor\s+mateus|the\s+emperor|emperor|omega|dissidia|nil)\b/i;
+  /\b(?:jack\s+garland|garland|warrior\s+of\s+light|darkness\s+manifest|the\s+transcendent|transcendent|from\s+hell\s+risen|death\s+machine|cyclic\s+warrior|light\s+of\s+order|emperor\s+mateus|the\s+emperor|emperor|omega|dissidia|nil|astos|chaos\s+advent)\b/i;
 
 // Mirrors BestiaryEntry.spoilerAlias without statically importing encyclopediaData.ts
 const INLINE_ENEMY_SPOILER_ALIAS: Record<string, string> = {
@@ -155,9 +155,16 @@ export const CORE_SEARCH_DOCS: SearchDoc[] = [
       targetId: sm.id,
       category: sm.purpleOrb ? 'Purple Orb Side Mission' : 'Base Side Mission',
       rawTitle: sm.name,
-      rawSubtitle: `${sm.location} · ${sm.unlockMethod}`,
-      rawBody: [sm.orbExactGuide ?? '', sm.rewards, sm.tip].join(' '),
-      rawKeywords: `${sm.location} ${sm.purpleOrb ? 'purple orb memory memento hidden side mission' : 'side mission'}`,
+      rawSubtitle: `${sm.location}${sm.missionLevel ? ` (${sm.missionLevel})` : ''} · ${sm.unlockMethod}`,
+      rawBody: [
+        sm.objective ?? '',
+        sm.orbExactGuide ?? '',
+        sm.lorePickup ?? '',
+        sm.rewards,
+        sm.tip,
+        ...(sm.routeSteps ?? []),
+      ].join(' '),
+      rawKeywords: `${sm.location} ${sm.missionLevel ?? ''} ${sm.purpleOrb ? 'purple orb memory memento hidden side mission' : 'side mission'}`,
     }),
   ),
 
@@ -169,7 +176,13 @@ export const CORE_SEARCH_DOCS: SearchDoc[] = [
       category: `${dg.pack} Gauntlet`,
       rawTitle: dg.name,
       rawSubtitle: `${dg.location} · ${dg.pack}`,
-      rawBody: [dg.bosses, dg.extraModeAllowed, dg.tip].join(' '),
+      rawBody: [
+        dg.unlockGate ?? '',
+        dg.bosses,
+        dg.extraModeAllowed,
+        dg.tip,
+        ...(dg.phasePlan ?? []),
+      ].join(' '),
       rawKeywords: `${dg.pack} gauntlet boss rush ${dg.location}`,
       editionOnly: 'complete-dlc',
     }),

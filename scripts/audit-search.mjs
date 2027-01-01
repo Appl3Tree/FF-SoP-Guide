@@ -50,6 +50,7 @@ try {
 
   for (const secret of [
     'Jack Garland',
+    'Garland',
     'Warrior of Light',
     'Darkness Manifest',
     'The Transcendent',
@@ -57,10 +58,25 @@ try {
     'Death Machine',
     'Omega',
     'Cyclic Warrior',
+    'Light of Order',
+    'Emperor Mateus',
+    'The Emperor',
+    'Astos',
+    'Chaos Advent',
   ]) {
     const safeHits = searchDocs(all, secret, { spoilerSafe: true, limit: 5 });
     if (safeHits.length > 0) {
       failures.push(`Spoiler leaked under spoilerSafe=true for "${secret}": ${safeHits[0].id}`);
+    }
+  }
+
+  const safeLeakRe =
+    /\b(?:jack\s+garland|garland|warrior\s+of\s+light|darkness\s+manifest|the\s+transcendent|from\s+hell\s+risen|death\s+machine|cyclic\s+warrior|light\s+of\s+order|emperor\s+mateus|the\s+emperor|omega|astos|chaos\s+advent)\b/i;
+  for (const doc of all) {
+    const safeBlob = `${doc.safeTitle} ${doc.safeSubtitle} ${doc.safeBody} ${doc.safeKeywords}`;
+    const match = safeBlob.match(safeLeakRe);
+    if (match) {
+      failures.push(`Raw spoiler "${match[0]}" leaked in safe fields of ${doc.id}`);
     }
   }
 

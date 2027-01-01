@@ -306,12 +306,13 @@ export const ARCHIVE_COLLECTIONS: ArchiveCollectionSummary[] = [
     count: '40 Base + 8 DLC 3 (48 Total)',
     trophyRequired: 'No (0 trophies — optional lore, 0 permanently missable)',
     details:
-      'Of the 40 Base Missives, 17 unlock on mission entry and 23 must be picked up as orange orbs in Main and Side Missions. DLC 3 adds 8 bonus entries (One Spirit’s Missives I–V and [[SPOILER:DLC 3 Antagonist|Emperor Mateus]]’s redacted Missives I–III).',
+      'Of the 40 Base Missives, 17 unlock on mission entry and 23 must be picked up as orange orbs in Main and Side Missions. DLC 3 adds 8 bonus entries: One Spirit’s Missives I–V (Concerning Myself, My Role, To Guide to the Seat of Divinity, The Lufenians, The Edge of Space Time) and [[SPOILER:DLC 3 Antagonist|Emperor Mateus]]’s redacted ████’s Missives I–III ([[SPOILER:Missive I Subject|Garland]], The Power of Chaos, Crystals).',
     notableLocations: [
-      'Missive IV is on the short ship bridge in The Believer; XXXII is down the stairs with two Flan Princesses in The Avenger.',
+      'Missive IV is on the short wooden ship bridge in The Believer; XXXII is in the small side room with two Flan Princesses off the long hall in The Avenger.',
       'Missives XIV, XVIII, XXI and XXIV are directly ahead at the starts of the Wind, Fire, Earth and Water Ebon Memories refights. XXXVII is at the start of The Soul Seeker.',
       'Warriors of Calamity: XXXIX is past the first Cube, XXVII and XXXI are in the Temple of the Dead, XXXVIII is in the Shrine of Bygone Light, XXVIII is on the fallen pillar, and XL is at the Tower of Fate stairs.',
-      'One Spirit’s Missive III: In A Hopeful Future at the Edge of Space-Time on Lufenia difficulty, look behind the wall to the right of the second save point (Cube). This location is reported, not confirmed. The other 7 DLC 3 missives do not have confirmed room locations.',
+      'DLC 3 — ████’s Missive III (Crystals) [Confirmed]: Inside Different Future, lose once to [[SPOILER:DLC 3 Secret Boss|From Hell Risen]] and retry; check beside the retry Cube (some players see it added directly to the battle tips log).',
+      'DLC 3 — One Spirit’s Missive III [Reported, unconfirmed]: Behind the wall to the right of the second Cube in A Hopeful Future (Edge of Space-Time, Lufenia). The other 6 DLC 3 missives (One Spirit’s I, II, IV, V and ████’s I, II) have no confirmed room locations across English or Japanese guides.',
     ],
   },
   {

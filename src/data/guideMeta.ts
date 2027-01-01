@@ -61,7 +61,7 @@ export const EDITION_META: Record<
     platforms: 'PS5 · PS4 · Xbox · Steam · Epic Games Store',
     contentScope: '46 Base Trophies (incl. Platinum) · 28 Jobs · 8 Weapons · 24 Side Missions',
     jobCapSummary: 'Job Lv. 99 (CHAOS Limit Releases) · 400% Max Job Affinity · Lv. 300 Gear',
-    extraModeNote: 'Extra Mode patch is FREE for Base Game owners (caps drops at ★3; trophies still unlock)',
+    extraModeNote: 'Extra Mode patch is FREE for Base Game owners (trophies still unlock; Ver 1.23+ relaxed its launch ★3 drop cap)',
   },
 };
 

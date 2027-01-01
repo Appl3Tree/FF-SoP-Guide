@@ -78,6 +78,18 @@ try {
   if (mod.SIDE_MISSIONS.length !== 24) errors.push(`Expected 24 base side missions, got ${mod.SIDE_MISSIONS.length}`);
   const orbCount = mod.SIDE_MISSIONS.filter((m) => m.purpleOrb).length;
   if (orbCount !== 7) errors.push(`Expected 7 Purple Orb side missions, got ${orbCount}`);
+  for (const sm of mod.SIDE_MISSIONS) {
+    if (!sm.objective || !sm.missionLevel) errors.push(`Side Mission ${sm.id} missing objective or missionLevel`);
+    if (!Array.isArray(sm.routeSteps) || sm.routeSteps.length < 4) {
+      errors.push(`Side Mission ${sm.id} must have >= 4 playable routeSteps`);
+    }
+  }
+  for (const dg of mod.DLC_GAUNTLETS) {
+    if (!dg.unlockGate) errors.push(`DLC Gauntlet ${dg.id} missing unlockGate`);
+    if (!Array.isArray(dg.phasePlan) || dg.phasePlan.length < 3) {
+      errors.push(`DLC Gauntlet ${dg.id} must have >= 3 phasePlan steps`);
+    }
+  }
   if (mod.JOBS.length !== 35) errors.push(`Expected 35 total jobs, got ${mod.JOBS.length}`);
   if (mod.WEAPON_TYPES.length !== 10) errors.push(`Expected 10 weapon types, got ${mod.WEAPON_TYPES.length}`);
 
